@@ -44,6 +44,13 @@ talks:
     url: https://gais.jp/gais25/
 
 media:
+  - date: 2026-07-16
+    en: >
+      Featured in <strong>AERA DIGITAL</strong> (in Japanese): an article on a first-year seminar in the Faculty of Information Science and Technology
+      where engineers from companies teach the principles of generative AI, with comments from Yukio Uematsu as the faculty member in charge.
+    ja: >-
+      <strong>AERA DIGITAL</strong>「「数学を勉強する意味が分かる」東京理科大1年生を感心させた授業とは　「MetaMoJi」社員が教えた生成AIの原理」（研究会担当教員としてコメント）
+    url: https://dot.asahi.com/articles/-/287315?page=2
   - date: 2026-01-28
     en: >
       Interview in <strong>PC-Webzine</strong> (in Japanese): “The future of ‘googling’ will be shaped by humans, not AI &mdash;
@@ -51,6 +58,13 @@ media:
     ja: >-
       <strong>PC-Webzine</strong> 著名人インタビュー「あの人のスマートワークが知りたい！」第59回「“ググる”の未来はAIではなく人間が作る 〜情報検索研究の第一人者 東京理科大学 植松幸生さんに聞いた〜」
     url: https://www.pc-webzine.com/article/3411
+  - date: 2019-06-27
+    en: >
+      Interview in <strong>HRzine</strong> (IT Jinzai Lab; in Japanese) with Hiroshi Esaki (The University of Tokyo) on JPHACKS,
+      a nationwide hackathon for university students that aims to discover future innovators.
+    ja: >-
+      <strong>HRzine</strong>（IT人材ラボ）「今年も10月より開催、全国の大学生が参加するハッカソン「JPHACKS」で将来のイノベーター発掘を目指す――東京大学 江崎浩氏、ノキア 植松幸生氏」（八鍬 悟志 著／市古 明典 聞き手）
+    url: https://hrzine.jp/article/detail/1716
 
 service:
   - date: 2026-03
