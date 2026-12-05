@@ -74,6 +74,7 @@ announcements:
 
 ## トピックス
 
+- 生成型クエリ拡張とリランキングに関する論文<em>GenQER</em>が **IMCOM 2027**（台北、2027年1月）に採択されました。
 - **TREC 2025 RAG トラック**に参加し、ナラティブを観点ごとに分解して少数の「キーストーン文書」で生成を補強する<em>Keystone-Docs RAG</em>を提案しました。[[論文]](https://trec.nist.gov/pubs/trec34/papers/tus.rag.pdf)
 - 学術論文に対する根拠付き質問応答システム<em>Lit3R</em>（Retrieve–Relate–Read）が、EMNLP 2026 の国際 AI コンペティション「LitTraceQA」で**第3位**に入賞しました。[[論文]](https://aclanthology.org/2026.groundlm-1.89/)
 - 日本の法令に関する多肢選択式質問応答データセット<em>LawQA-JP</em>を、言語処理学会年次大会で2年連続発表しました（NLP2025、NLP2026）。[[論文]](https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/TS3-12.pdf)

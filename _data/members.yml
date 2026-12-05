@@ -353,8 +353,8 @@
   image: null
   year: 2026
   career: null
-- name: 林 あいら
-  name_ja: null
+- name: Aira Hayashi
+  name_ja: 林 あいら
   role: Alumni
   affiliation: null
   research: 精度悪化事例の分析に基づく制約付きプロンプト設計による疑似参照生成型クエリ拡張の改善
@@ -363,7 +363,7 @@
   github: null
   image: null
   year: 2026
-  career: null
+  career: Ochanomizu University
 - name: Fu Seki
   name_ja: 関 風優
   role: Alumni

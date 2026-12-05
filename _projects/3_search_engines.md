@@ -12,6 +12,8 @@ among millions in milliseconds. We study indexing and ranking techniques that ar
 
 ### Selected work
 
+- **Generative query expansion and reranking.**
+  _GenQER_ compares strategy selection with strategy integration for LLM-based generative query expansion and reranking (IMCOM 2027).
 - **Sentence-based inverted index for proximity scoring.**
   Word-position indexes grow very large. By recording only whether a term occurs in each _sentence_, we obtained proximity-aware ranking
   with much smaller indexes and faster search. The method was built into a commercial search engine and evaluated on Japanese and English IR test collections
@@ -30,8 +32,9 @@ among millions in milliseconds. We study indexing and ranking techniques that ar
 
 ### Ongoing topics
 
+- LLM-based query expansion and reranking
 - Hybrid sparse/dense retrieval and learned sparse representations
 - Efficient indexing for large-scale and multilingual (especially Japanese) collections
 - Ranking evaluation and test collection construction
 
-**Related publications:** {% cite uematsu2008proximity uematsu2008dbsj suhara2010tod suhara2009deim inoue2009deim fujioka2008bitmap uematsu2014patent uematsu2006clustering kataoka2006navigational inoue2010rapid inoue2010webapi %}
+**Related publications:** {% cite hayashi2027genqer uematsu2008proximity uematsu2008dbsj suhara2010tod suhara2009deim inoue2009deim fujioka2008bitmap uematsu2014patent uematsu2006clustering kataoka2006navigational inoue2010rapid inoue2010webapi %}

@@ -74,6 +74,10 @@ We take a practical approach that spans algorithms, systems, and real applicatio
 
 <ul class="highlight-list">
   <li>
+    <strong>IMCOM 2027</strong> &mdash; <em>GenQER</em>: strategy selection versus integration for generative query expansion and reranking
+    (to appear, Taipei, January 2027).
+  </li>
+  <li>
     <strong>TREC 2025 RAG Track</strong> &mdash; We participated with <em>Keystone-Docs RAG</em>, a coverage-aware method that decomposes a
     narrative into sub-questions and augments generation with a small set of “keystone” documents.
     <a href="https://trec.nist.gov/pubs/trec34/papers/tus.rag.pdf" target="_blank" rel="noopener">[paper]</a>
