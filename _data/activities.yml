@@ -1,0 +1,61 @@
+# Awards, invited talks, media, and academic service of the lab.
+# Rendered on /activities/ (English) and /ja/activities.html (Japanese). Newest first within each section.
+# Each item: date (YYYY-MM-DD or YYYY), en / ja (HTML allowed), url (optional source link).
+
+awards:
+  - date: 2026-11-15
+    en: >
+      <strong>JPHACKS 2026 Award Day &mdash; Sponsor Award</strong> (Mitsubishi Heavy Industries Award / SecureCycle Award).
+      内藤 大貴 (B4) for <em>“みーつけた” (Mi-tsuketa)</em>, a service that uses AI to visualize, post by post, how far a user can be identified by combining their social-media posts.
+    ja: >-
+      <strong>JPHACKS 2026 Award Day スポンサー賞</strong>（三菱重工賞／セキュアサイクル賞）。内藤 大貴（学部4年）「みーつけた（その投稿、組み合わせると、どこまで分かる？）」
+    url: https://www.tus.ac.jp/today/archive/20261118_8749.html
+  - date: 2026-10-29
+    en: >
+      <strong>LitTraceQA Shared Task (GroundLM 2026 at EMNLP 2026) &mdash; 3rd place</strong> in the official results.
+      Team “tus-nlp” (Akira Ise, Kotaro Kumagai, Yuta Yamaguchi, Hisanori Ozaki, Yukio Uematsu, Ikuya Yamada) with the <em>Lit3R</em> system.
+    ja: >-
+      <strong>EMNLP 2026 国際 AI コンペティション「LitTraceQA」第3位</strong>。チーム「tus-nlp」（伊勢 瑛、熊谷 虎太朗、山口 雄大、尾崎 尚憲、植松 幸生、山田 育矢）による AI システム「Lit3R」の開発
+    url: https://www.tus.ac.jp/today/archive/20261105_0205.html
+  - date: 2026-03-23
+    en: >
+      <strong>IPSJ 88th National Convention &mdash; Student Encouragement Award</strong> &times; 2.
+      Koyuki Otani (B4), “Similar case retrieval based on clinical-viewpoint decomposition of medical cases using LLMs”;
+      山根 彩莉 (B4), “A memory-managing LLM agent expressing understanding and empathy to reduce loneliness among young people” (titles translated).
+    ja: >-
+      <strong>情報処理学会 第88回全国大会 学生奨励賞</strong>（2件）。大谷 呼幸（学部4年）「LLMを用いた症例の臨床観点分解に基づく類似症例検索システム」、山根 彩莉（学部4年）「若年層の孤独感を軽減する理解・共感の表現のための記憶管理LLMエージェント」
+    url: https://www.tus.ac.jp/today/archive/20260327_9834.html
+  - date: 2008
+    en: >
+      <strong>WebDB Forum 2008 &mdash; Sponsor Award</strong> (Blog Watcher Award).
+      Yoshihiko Suhara, Yukio Uematsu, Takafumi Inoue, Ryoji Kataoka (NTT Cyber Solutions Laboratories),
+      “Spammer detection based on tagging behavior of social bookmarking users” (title translated).
+    ja: >-
+      <strong>WebDB Forum 2008 企業賞（ブログウオッチャー賞）</strong>。数原 良彦、植松 幸生、井上 孝史、片岡 良治（NTTサイバーソリューション研究所）「ソーシャルブックマークユーザのタグ付与行動に基づくスパマー判別手法」
+    url: https://www.ipsj.or.jp/award/webdb-award3.html
+
+talks:
+  - date: 2026-11-24
+    en: >
+      <strong>“Latest developments in Government AI <em>Gennai</em>”</strong> (in Japanese).
+      The 25th GenAI Study Meeting / GAIS Gennai Project Kick-off, Generative AI Association (GAIS), Tokyo and online.
+    ja: >-
+      <strong>「ガバメントAI源内の最新動向」</strong>。第25回 GenAI勉強会／GAIS源内プロジェクト キックオフ（一般社団法人 生成AI協会）、東京・オンライン
+    url: https://gais.jp/gais25/
+
+media:
+  - date: 2026-01-28
+    en: >
+      Interview in <strong>PC-Webzine</strong> (in Japanese): “The future of ‘googling’ will be shaped by humans, not AI &mdash;
+      an interview with Yukio Uematsu, a leading researcher in information retrieval.”
+    ja: >-
+      <strong>PC-Webzine</strong> 著名人インタビュー「あの人のスマートワークが知りたい！」第59回「“ググる”の未来はAIではなく人間が作る 〜情報検索研究の第一人者 東京理科大学 植松幸生さんに聞いた〜」
+    url: https://www.pc-webzine.com/article/3411
+
+service:
+  - date: 2026-03
+    en: >
+      Organizer, Theme Session 3 “Natural Language Processing in the Legal Domain”, the 32nd Annual Meeting of the Association for Natural Language Processing (NLP2026).
+    ja: >-
+      言語処理学会 第32回年次大会（NLP2026）テーマセッション3「法ドメインにおける言語処理」オーガナイザ
+    url: https://www.anlp.jp/proceedings/annual_meeting/2026/

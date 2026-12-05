@@ -15,7 +15,11 @@ among millions in milliseconds. We study indexing and ranking techniques that ar
 - **Sentence-based inverted index for proximity scoring.**
   Word-position indexes grow very large. By recording only whether a term occurs in each _sentence_, we obtained proximity-aware ranking
   with much smaller indexes and faster search. The method was built into a commercial search engine and evaluated on Japanese and English IR test collections
-  (ECDL 2008; US Patent 8,909,654).
+  (DBWeb 2007; ECDL 2008; DBSJ Letters 2008; US Patent 8,909,654).
+- **Posting-list processing for full-text search.**
+  Merging posting lists with compound words in mind, and strategies for which phrase indexes to keep (DEIM 2009).
+- **Learning to rank from multiple sources.**
+  Transfer learning for ranking with information sources whose relevance distributions differ (WebDB Forum 2009; IPSJ Transactions on Databases 2010).
 - **Bitmap indexes for information retrieval.**
   Applying bitmap indexing from databases to full-text retrieval (WWW 2008).
 - **Search result presentation.**
@@ -30,4 +34,4 @@ among millions in milliseconds. We study indexing and ranking techniques that ar
 - Efficient indexing for large-scale and multilingual (especially Japanese) collections
 - Ranking evaluation and test collection construction
 
-**Related publications:** {% cite uematsu2008proximity fujioka2008bitmap uematsu2014patent uematsu2006clustering kataoka2006navigational inoue2010rapid inoue2010webapi %}
+**Related publications:** {% cite uematsu2008proximity uematsu2008dbsj suhara2010tod suhara2009deim inoue2009deim fujioka2008bitmap uematsu2014patent uematsu2006clustering kataoka2006navigational inoue2010rapid inoue2010webapi %}

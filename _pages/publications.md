@@ -15,8 +15,18 @@ nav_order: 2
 
 {% include bib_search.liquid %}
 
+## International Conferences & Journals
+
 <div class="publications">
 
-{% bibliography %}
+{% bibliography --query @*[domestic!=true] %}
+
+</div>
+
+## Domestic Journals, Conferences & Articles (Japan)
+
+<div class="publications">
+
+{% bibliography --query @*[domestic=true] %}
 
 </div>

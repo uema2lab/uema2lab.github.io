@@ -4,6 +4,9 @@
 % Publications of Uematsu Laboratory.
 % Sources: Google Scholar (user=eIKdQUQAAAAJ), TUS Research Portal (Pure), ACL Anthology, Crossref.
 % abbr = venue badge; selected = {true} shows the paper on the home page.
+% Domestic (Japanese-language) papers have domestic = {true} and note = {in Japanese};
+% write Japanese names in braces ({植松 幸生}) so they print family name first.
+% Sources for domestic papers: TUS researcher database, ANLP proceedings, IPSJ award pages.
 
 @inproceedings{ise-etal-2026-lit3r,
   title     = {{L}it3{R}: Retrieve{--}Relate{--}Read for Evidence-Grounded Question Answering over Scientific Literature},
@@ -23,7 +26,7 @@
 
 @inproceedings{uematsu2025keystone,
   title     = {Keystone-Docs {RAG} at {TREC} 2025: Coverage-Aware Few-Document Augmentation via Narrative Decomposition},
-  author    = {Uematsu, Yukio and Otani, K. and Shiroyama, T. and Tsuchida, M.},
+  author    = {Uematsu, Yukio and Otani, Koyuki and Shiroyama, Tomoyuki and Tsuchida, Masaaki},
   booktitle = {Proceedings of the Thirty-Fourth Text REtrieval Conference (TREC 2025)},
   year      = {2025},
   pdf       = {https://trec.nist.gov/pubs/trec34/papers/tus.rag.pdf},
@@ -45,16 +48,6 @@
   selected  = {true}
 }
 
-@techreport{oki2017ensemble,
-  title       = {Model Ensemble for Failure Event Detection using Multiple User Activity Data on the Web},
-  author      = {Oki, Motoyuki and Takeuchi, Koh and Uematsu, Yukio},
-  institution = {IEICE Technical Report},
-  volume      = {117},
-  number      = {212},
-  pages       = {123--128},
-  year        = {2017},
-  abbr        = {IEICE}
-}
 
 @techreport{sahu2015glean,
   title       = {Glean: The Framework of a Network Quality Data Assessing Engine},
@@ -64,7 +57,8 @@
   number      = {307},
   pages       = {147--152},
   year        = {2015},
-  abbr        = {IEICE}
+  abbr        = {IEICE},
+  domestic    = {true}
 }
 
 @misc{uematsu2014patent,
@@ -122,21 +116,11 @@
   abbr      = {WWW}
 }
 
-@techreport{suhara2008spammer,
-  title       = {Spammer Detection based on Tagging Behavior in Social Bookmarking Systems},
-  author      = {Suhara, Y. and Uematsu, Yukio and Inoue, T. and Kataoka, R.},
-  institution = {IEICE Technical Report},
-  volume      = {108},
-  number      = {329},
-  pages       = {7--8},
-  year        = {2008},
-  abbr        = {IEICE}
-}
 
 @inproceedings{uematsu2006clustering,
   title     = {Clustering Presentation of Web Image Retrieval Results Using Textual Information and Image Features},
-  author    = {Uematsu, Yukio and Kataoka, R. and Takeno, H.},
-  booktitle = {Proceedings of the 24th IASTED International Conference on Internet and Multimedia Systems and Applications},
+  author    = {Uematsu, Yukio and Kataoka, Ryoji and Takeno, Hiroshi},
+  booktitle = {24th IASTED International Multi-Conference on Applied Informatics, EuroIMSA},
   year      = {2006},
   abbr      = {IASTED}
 }
@@ -158,5 +142,330 @@
   booktitle = {Proceedings of the 15th Annual Conference of the Japanese Society for Artificial Intelligence (JSAI 2001)},
   pages     = {52},
   year      = {2001},
+  abbr      = {JSAI},
+  domestic  = {true}
+}
+
+@inproceedings{uematsu2023iciam,
+  title     = {Network Security and Analytics for Reliability},
+  author    = {Uematsu, Yukio},
+  booktitle = {10th International Congress on Industrial and Applied Mathematics (ICIAM 2023), Industrial Mini-Symposium “Secure Computing: Maintaining Personal Privacy while Analyzing Data”},
+  year      = {2023},
+  abbr      = {ICIAM}
+}
+
+@inproceedings{imabayashi2022wfiot,
+  title     = {Secure Computing and {DX} With {IoT} Data},
+  author    = {Imabayashi, Hiroki and Kobayashi, Mei and Yamana, Hayato and Uematsu, Yukio and Uramoto, Naohiko and Small, Peter},
+  booktitle = {IEEE 8th World Forum on Internet of Things (WF-IoT 2022), Indf-04-4},
+  year      = {2022},
+  abbr      = {WF-IoT}
+}
+
+@inproceedings{uematsu2002trec,
+  title     = {Using Inductive Logic Programming for Question and Answering},
+  author    = {Uematsu, Yukio and Ohwada, Hayato},
+  booktitle = {Proceedings of the Eleventh Text REtrieval Conference (TREC 2002)},
+  pages     = {546--556},
+  year      = {2002},
+  abbr      = {TREC}
+}
+
+% ---------------------------------------------------------------------------
+% Domestic journals, conferences, and articles (in Japanese)
+% ---------------------------------------------------------------------------
+
+@inproceedings{tano2026quizbcp,
+  title     = {{QuizBCP}：病院{BCP}を根拠とした訓練用多肢選択問題の生成},
+  author    = {{田野 颯} and {内藤 大貴} and {北野 信之介} and {田上 隆} and {植松 幸生}},
+  booktitle = {第12回 日本救急救命学会学術集会},
+  month     = oct,
+  year      = {2026},
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {JSEMS}
+}
+
+@inproceedings{hachisu2026fit,
+  title     = {正誤判定のための取得条文の十分性評価に基づく反復的なクエリ拡張戦略},
+  author    = {{蜂巢 巧明} and {植松 幸生} and {土田 正明}},
+  booktitle = {第25回情報科学技術フォーラム（FIT2026）},
+  month     = sep,
+  year      = {2026},
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {FIT}
+}
+
+@inproceedings{kawaguchi2026fit,
+  title     = {店頭販促カタログを対象とした商品スキーマ推定に基づくエージェント型検索システムの開発},
+  author    = {{川口 翔太} and {細川 優} and {米谷 一希} and {植松 幸生}},
+  booktitle = {第25回情報科学技術フォーラム（FIT2026）},
+  month     = sep,
+  year      = {2026},
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {FIT}
+}
+
+@inproceedings{uematsu2026lawqa,
+  title     = {{LawQA-JP}: 日本の法令に関する多肢選択式質問応答データセットの公開と分析},
+  author    = {{植松 幸生} and {大杉 直也}},
+  booktitle = {言語処理学会第32回年次大会 発表論文集（NLP2026）},
+  pages     = {TS3-12},
+  month     = mar,
+  year      = {2026},
+  pdf       = {https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/TS3-12.pdf},
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {NLP}
+}
+
+@inproceedings{samochi2026ipsj,
+  title     = {論理的推論のための大規模言語モデルによる自然言語の一階述語論理への変換戦略の比較},
+  author    = {{佐持 三四郎} and {土田 正明} and {植松 幸生}},
+  booktitle = {情報処理学会 第88回全国大会},
+  month     = mar,
+  year      = {2026},
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {IPSJ}
+}
+
+@inproceedings{otani2026ipsj,
+  title      = {{LLM}を用いた症例の臨床観点分解に基づく類似症例検索システム},
+  author     = {{大谷 呼幸} and {土田 正明} and {植松 幸生}},
+  booktitle  = {情報処理学会 第88回全国大会},
+  month      = mar,
+  year       = {2026},
+  note       = {in Japanese},
+  domestic   = {true},
+  award      = {IPSJ 88th National Convention, Student Encouragement Award (学生奨励賞)},
+  award_name = {Student Award},
+  abbr       = {IPSJ}
+}
+
+@inproceedings{yamane2026ipsj,
+  title      = {若年層の孤独感を軽減する理解・共感の表現のための記憶管理{LLM}エージェント},
+  author     = {{山根 彩莉} and {土田 正明} and {植松 幸生}},
+  booktitle  = {情報処理学会 第88回全国大会},
+  month      = mar,
+  year       = {2026},
+  note       = {in Japanese},
+  domestic   = {true},
+  award      = {IPSJ 88th National Convention, Student Encouragement Award (学生奨励賞)},
+  award_name = {Student Award},
+  abbr       = {IPSJ}
+}
+
+@inproceedings{uematsu2025nlp,
+  title     = {複数の{LLM}を用いた法令{QA}タスクの{Ground Truth Curation}},
+  author    = {{植松 幸生} and {大杉 直也}},
+  booktitle = {言語処理学会第31回年次大会 発表論文集（NLP2025）},
+  pages     = {Q6-3},
+  month     = mar,
+  year      = {2025},
+  pdf       = {https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/Q6-3.pdf},
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {NLP}
+}
+
+@inproceedings{suhara2008webdb,
+  title      = {ソーシャルブックマークユーザのタグ付与行動に基づくスパマー判別手法},
+  author     = {{数原 良彦} and {植松 幸生} and {井上 孝史} and {片岡 良治}},
+  booktitle  = {WebDB Forum 2008},
+  year       = {2008},
+  note       = {in Japanese},
+  domestic   = {true},
+  award      = {WebDB Forum 2008, Sponsor Award (企業賞・ブログウオッチャー賞)},
+  award_name = {Sponsor Award},
+  abbr       = {WebDB}
+}
+
+@inproceedings{oki2017webdb,
+  title     = {{Web}上の複数のユーザ行動データを用いたモデルアンサンブル法に基づく故障イベント検知},
+  author    = {{大木 基至} and {竹内 孝} and {植松 幸生}},
+  booktitle = {Webとデータベースに関するフォーラム（WebDB Forum 2017）},
+  year      = {2017},
+  pages     = {123--128},
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {WebDB}
+}
+
+@article{suhara2010tod,
+  title     = {適合性分布が異なる情報源を用いたランキング学習},
+  author    = {{数原 良彦} and {宮原 伸二} and {植松 幸生} and {金田 有二} and {藤野 昭典} and {片岡 良治}},
+  journal   = {情報処理学会論文誌データベース（TOD）},
+  year      = {2010},
+  volume    = {3},
+  number    = {3},
+  pages     = {99--111},
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {IPSJ TOD}
+}
+
+@article{suhara2009dbsj,
+  title     = {ソーシャルブックマークにおけるタグ付与行動に基づくスパマー判別},
+  author    = {{数原 良彦} and {井上 孝史} and {植松 幸生}},
+  journal   = {日本データベース学会論文誌},
+  year      = {2009},
+  volume    = {7},
+  number    = {4},
+  pages     = {31--36},
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {DBSJ}
+}
+
+@article{uematsu2008dbsj,
+  title     = {文単位転置インデックスによる近接検索手法},
+  author    = {{植松 幸生} and {藤岡 健吾} and {井上 孝史} and {片岡 良治} and {大和田 勇人}},
+  journal   = {日本データベース学会Letters},
+  year      = {2008},
+  volume    = {6},
+  number    = {4},
+  pages     = {21--24},
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {DBSJ}
+}
+
+@inproceedings{suhara2009deim,
+  title     = {全文検索における複合語を考慮した転置リストの併合処理},
+  author    = {{数原 良彦} and {植松 幸生} and {安田 宜仁} and {井上 孝史} and {片岡 良治}},
+  booktitle = {データ工学と情報マネジメントに関するフォーラム（DEIM2009）},
+  year      = {2009},
+  pages     = {C7-2},
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {DEIM}
+}
+
+@inproceedings{inoue2009deim,
+  title     = {全文検索システムにおけるフレーズインデックス保持戦略},
+  author    = {{井上 孝史} and {植松 幸生} and {安田 宜仁} and {片岡 良治}},
+  booktitle = {データ工学と情報マネジメントに関するフォーラム（DEIM2009）},
+  year      = {2009},
+  pages     = {C7-3},
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {DEIM}
+}
+
+@inproceedings{suhara2009webdb,
+  title     = {複数情報源を用いた転移学習によるランキング学習},
+  author    = {{数原 良彦} and {植松 幸生} and {藤野 昭典} and {片岡 良治}},
+  booktitle = {Webとデータベースに関するフォーラム（WebDB Forum 2009）},
+  year      = {2009},
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {WebDB}
+}
+
+@inproceedings{uematsu2007dbweb,
+  title     = {文単位転置インデックスによる近接検索手法},
+  author    = {{植松 幸生} and {藤岡 健吾} and {井上 孝史} and {片岡 良治} and {大和田 勇人}},
+  booktitle = {データベースとWeb情報システムに関するシンポジウム（DBWeb2007）},
+  year      = {2007},
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {DBWeb}
+}
+
+@inproceedings{uematsu2009ieice,
+  title     = {ユーザの興味を捉える検索/レコメンド技術の研究開発},
+  author    = {{植松 幸生} and {茂木 一男} and {澤口 文彦}},
+  booktitle = {電子情報通信学会技術研究報告（データ工学）},
+  year      = {2009},
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {IEICE}
+}
+
+@inproceedings{uematsu2007dbs,
+  title     = {{HTML}の類似構造を利用した{Web Wrapper}の横断的適用による高精度な情報抽出},
+  author    = {{植松 幸生} and {内山 俊郎} and {片岡 良治} and {松井 藤五郎} and {大和田 勇人}},
+  booktitle = {情報処理学会 第141回データベースシステム研究会（DBS）},
+  year      = {2007},
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {IPSJ DBS}
+}
+
+@inproceedings{uematsu2007jsai,
+  title     = {複数の{Web Wrapper}を用いた実用的な情報抽出},
+  author    = {{植松 幸生} and {内山 俊郎} and {片岡 良治} and {松井 藤五郎} and {大和田 勇人}},
+  booktitle = {第21回人工知能学会全国大会},
+  year      = {2007},
+  note      = {in Japanese},
+  domestic  = {true},
   abbr      = {JSAI}
+}
+
+@inproceedings{uematsu2006jsai,
+  title     = {{Web}画像を手がかりとした人物に関する情報抽出の検討},
+  author    = {{植松 幸生} and {片岡 良治} and {大和田 勇人}},
+  booktitle = {第20回人工知能学会全国大会},
+  year      = {2006},
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {JSAI}
+}
+
+@inproceedings{uematsu2004fit,
+  title     = {親ページ分類を用いた{WEB}画像の実用的な検索方法},
+  author    = {{植松 幸生} and {竹野 浩} and {片岡 良治}},
+  booktitle = {第3回情報科学技術フォーラム（FIT2004）一般講演論文集},
+  year      = {2004},
+  volume    = {3},
+  number    = {2},
+  pages     = {11--12},
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {FIT}
+}
+
+@inproceedings{uematsu2001jssst,
+  title     = {制約帰納論理プログラミングに基づく{Web}ページの分類規則の学習},
+  author    = {{植松 幸生} and {大和田 勇人}},
+  booktitle = {日本ソフトウェア科学会 第18回大会},
+  year      = {2001},
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {JSSST}
+}
+
+@inproceedings{uematsu2001jsai,
+  title     = {{Web}マイニングにおける{Web}データの視覚化及びその検索},
+  author    = {{植松 幸生} and {大和田 勇人}},
+  booktitle = {第15回人工知能学会全国大会},
+  year      = {2001},
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {JSAI}
+}
+
+@article{uematsu2022forum,
+  title     = {モバイルネットワークを活用した{IoT}社会に向けて},
+  author    = {{植松 幸生}},
+  journal   = {東京理科大学 科学教養誌「科学フォーラム」},
+  year      = {2022},
+  month     = oct,
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {Article}
+}
+
+@article{uematsu2014forum,
+  title     = {米国クラウドソーシング研究最前線},
+  author    = {{植松 幸生}},
+  journal   = {東京理科大学 科学教養誌「科学フォーラム」},
+  year      = {2014},
+  month     = aug,
+  note      = {in Japanese},
+  domestic  = {true},
+  abbr      = {Article}
 }

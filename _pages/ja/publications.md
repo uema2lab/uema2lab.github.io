@@ -22,8 +22,18 @@ en_url: /publications/
   <a class="lang-en" href="{{ page.en_url | default: '/' | relative_url }}" lang="en"><i class="fa-solid fa-globe"></i> English</a>
 </nav>
 
+## 国際会議・国際論文誌
+
 <div class="publications">
 
-{% bibliography %}
+{% bibliography --query @*[domestic!=true] %}
+
+</div>
+
+## 国内論文誌・国内会議・解説記事
+
+<div class="publications">
+
+{% bibliography --query @*[domestic=true] %}
 
 </div>

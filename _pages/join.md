@@ -4,7 +4,7 @@ title: join us
 permalink: /join/
 description: For prospective students and collaborators
 nav: true
-nav_order: 5
+nav_order: 6
 ---
 
 <p class="lang-ja" style="text-align: right; font-size: 0.85rem; margin: 0 0 0.5rem"><a href="{{ '/ja/join.html' | relative_url }}" lang="ja"><i class="fa-solid fa-globe"></i> 日本語</a></p>

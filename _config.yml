@@ -348,7 +348,7 @@ display_categories: [] # these categories will be displayed on the front page of
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Uematsu]
+  last_name: [Uematsu, 植松 幸生]
   first_name: [Yukio, Y.]
 
   style: apa

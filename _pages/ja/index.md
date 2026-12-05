@@ -3,7 +3,7 @@ layout: about
 title: 日本語
 permalink: /ja/
 nav: true
-nav_order: 7
+nav_order: 8
 lang: ja
 en_url: /
 subtitle: >
@@ -74,8 +74,10 @@ announcements:
 
 ## トピックス
 
-- **TREC 2025 RAG トラック**に参加し、ナラティブを観点ごとに分解して少数の「キーストーン文書」で生成を補強する_Keystone-Docs RAG_ を提案しました。[[論文]](https://trec.nist.gov/pubs/trec34/papers/tus.rag.pdf)
-- 学術論文に対する根拠付き質問応答システム _Lit3R_（Retrieve–Relate–Read）が、**GroundLM 2026**（ACL ワークショップ）のLitTraceQA シェアードタスクで end-to-end 4 位となりました。[[論文]](https://aclanthology.org/2026.groundlm-1.89/)
+- **TREC 2025 RAG トラック**に参加し、ナラティブを観点ごとに分解して少数の「キーストーン文書」で生成を補強する<em>Keystone-Docs RAG</em>を提案しました。[[論文]](https://trec.nist.gov/pubs/trec34/papers/tus.rag.pdf)
+- 学術論文に対する根拠付き質問応答システム<em>Lit3R</em>（Retrieve–Relate–Read）が、EMNLP 2026 の国際 AI コンペティション「LitTraceQA」で**第3位**に入賞しました。[[論文]](https://aclanthology.org/2026.groundlm-1.89/)
+- 日本の法令に関する多肢選択式質問応答データセット<em>LawQA-JP</em>を、言語処理学会年次大会で2年連続発表しました（NLP2025、NLP2026）。[[論文]](https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/TS3-12.pdf)
+- 情報処理学会 全国大会で学生奨励賞を2件、JPHACKS 2026 でスポンサー賞を受賞しました。[[受賞・講演]]({{ '/ja/activities.html' | relative_url }})
 
 ## 教員
 

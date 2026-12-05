@@ -79,9 +79,18 @@ We take a practical approach that spans algorithms, systems, and real applicatio
     <a href="https://trec.nist.gov/pubs/trec34/papers/tus.rag.pdf" target="_blank" rel="noopener">[paper]</a>
   </li>
   <li>
-    <strong>GroundLM 2026 (ACL workshop)</strong> &mdash; <em>Lit3R: Retrieve&ndash;Relate&ndash;Read</em> for evidence-grounded question answering over
-    scientific literature, ranked 4th end-to-end in the LitTraceQA shared task.
+    <strong>LitTraceQA Shared Task, 3rd place (GroundLM 2026 at EMNLP 2026)</strong> &mdash; <em>Lit3R: Retrieve&ndash;Relate&ndash;Read</em> for
+    evidence-grounded question answering over scientific literature.
     <a href="https://aclanthology.org/2026.groundlm-1.89/" target="_blank" rel="noopener">[paper]</a>
+  </li>
+  <li>
+    <strong>LawQA-JP</strong> &mdash; a multiple-choice question answering dataset on Japanese statutes, presented at the Annual Meetings of the
+    Association for Natural Language Processing (NLP 2025, 2026).
+    <a href="https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/TS3-12.pdf" target="_blank" rel="noopener">[paper (JA)]</a>
+  </li>
+  <li>
+    <strong>Student awards</strong> &mdash; IPSJ National Convention Student Encouragement Award &times; 2 and a JPHACKS 2026 Sponsor Award.
+    <a href="{{ '/activities/' | relative_url }}">[awards &amp; talks]</a>
   </li>
 </ul>
 
