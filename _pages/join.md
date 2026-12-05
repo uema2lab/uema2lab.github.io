@@ -7,6 +7,8 @@ nav: true
 nav_order: 5
 ---
 
+<p class="lang-ja" style="text-align: right; font-size: 0.85rem; margin: 0 0 0.5rem"><a href="{{ '/ja/join.html' | relative_url }}" lang="ja"><i class="fa-solid fa-globe"></i> 日本語</a></p>
+
 ## What we look for
 
 We welcome students who are curious about **how search works** and want to build systems that people actually use.
@@ -35,11 +37,4 @@ We are open to joint research with companies and public organizations on search,
 
 ---
 
-## 研究室配属を考えている皆さんへ（日本語）
-
-植松研究室は **情報検索（Information Retrieval）** を軸に、検索エンジンの索引・ランキング技術から、
-大規模言語モデルと検索を組み合わせる **RAG（検索拡張生成）**、大規模データマイニングまでを研究しています。
-研究経験は問いません。プログラミングが好きで、実際のデータで手を動かしながら考えるのが好きな人を歓迎します。
-TREC などの国際的な評価型ワークショップへの参加も積極的に行っています。
-
-研究室見学は随時受け付けています。[アクセス・連絡先]({{ '/contact/' | relative_url }})のページからご連絡ください。
+日本語での案内は [配属希望の方へ]({{ '/ja/join.html' | relative_url }}) をご覧ください。

@@ -8,6 +8,8 @@ nav_order: 1
 horizontal: true
 ---
 
+<p class="lang-ja" style="text-align: right; font-size: 0.85rem; margin: 0 0 0.5rem"><a href="{{ '/ja/research.html' | relative_url }}" lang="ja"><i class="fa-solid fa-globe"></i> 日本語</a></p>
+
 Our research asks a single question at different scales: **how can we find the information people need in massive data, and present it in a usable form?**
 We work across the IR stack &mdash; indexing and ranking algorithms, retrieval for large language models, question answering with evidence,
 and mining of large-scale behavioral data &mdash; and evaluate our methods on shared benchmarks such as TREC.

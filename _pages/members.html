@@ -52,6 +52,10 @@ _styles: >
   .member-updated { font-size: .75rem; color: var(--global-text-color-light); margin-top: 2.5rem; }
 ---
 
+<p class="lang-ja" style="text-align: right; font-size: 0.85rem; margin: 0 0 0.5rem">
+  <a href="{{ '/ja/members.html' | relative_url }}" lang="ja"><i class="fa-solid fa-globe"></i> 日本語</a>
+</p>
+
 {% assign members = site.data.members | default: empty %}
 
 <section class="member-group" id="pi">

@@ -15,6 +15,8 @@ announcements:
   limit: 5 # number of news items shown on the home page
 ---
 
+<p class="lang-ja" style="text-align: right; font-size: 0.85rem; margin: 0 0 0.5rem"><a href="{{ '/ja/' | relative_url }}" lang="ja"><i class="fa-solid fa-globe"></i> 日本語</a></p>
+
 <style>
   .lab-lead { font-size: 1.15rem; line-height: 1.75; }
   .lab-keywords { margin: 1rem 0 1.5rem; }

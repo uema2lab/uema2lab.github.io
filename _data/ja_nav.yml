@@ -1,0 +1,13 @@
+# 日本語ページ上部のサブナビゲーション（_pages/ja/*）
+- title: ホーム
+  url: /ja/
+- title: 研究内容
+  url: /ja/research.html
+- title: メンバー
+  url: /ja/members.html
+- title: 業績
+  url: /ja/publications.html
+- title: 配属希望の方へ
+  url: /ja/join.html
+- title: アクセス
+  url: /ja/contact.html
