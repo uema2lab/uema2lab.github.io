@@ -10,13 +10,14 @@
 サイトは英語なので、**Name には英語表記**を入れてください。
 
 - **Name**（名前）: タイトル。サイトに大きく表示される名前（例: Taro Rika）
-- **Name (JA)**（氏名）: テキスト。日本語表記（小さく併記）
-- **Role**（役職）: セレクト。`Professor` / `Associate Professor` / `Assistant Professor` / `Researcher` / `D1`〜`D3` / `M1` `M2` / `B3` `B4` / `Visiting Researcher` / `Alumni` など（`修士2年` などの日本語の値でも可）
+- **Name (JA)**（氏名）: テキスト。日本語表記（小さく併記）。ローマ字がまだ無い人は Name に日本語名を入れ、ここは空欄で構いません
+- **Role**（役職）: セレクト。`Faculty` / `Professor` / `Associate Professor` / `Visiting Associate Professor`（客員准教授） / `Assistant Professor` / `Researcher` / `Visiting Researcher`（客員研究員） / `D1`〜`D3` / `M1` `M2` / `B3` `B4` / `Visiting Researcher` / `Alumni` など（`修士2年` などの日本語の値でも可）
+- **Affiliation**（所属）: テキスト。研究室外のメンバーのみ（例: 創域情報学部）。カードに小さく表示
 - **Research Topic**（研究テーマ）: テキスト。カードに表示。卒業生は Thesis として表に表示
 - **Photo**（写真）: ファイル。自動で縮小して `assets/img/members/` に保存
-- **Email**（メール）: メール。公開してよい場合のみ
+- **Email**（メール）: メール。公開してよい場合のみ（空欄ならサイトに出ません）
 - **Website**（Webサイト） / **GitHub**: URL
-- **Year**（年度）: 数値。入学年度、卒業生は卒業年度
+- **Year**（年度）: 数値。卒業生は卒業した年（西暦、例: 2026年3月卒 → 2026）。在学生は空欄で可
 - **Next**（進路）: テキスト。卒業生の進路
 - **Order**（表示順）: 数値。小さいほど先に表示（空欄は後ろ）
 - **Public**（公開）: チェックボックス。**ON の人だけサイトに載ります**
@@ -25,6 +26,14 @@
 `_pages/members.html` の front matter `groups:` で変更できます。どのセクションにも含まれない Role の人は表示されないので、
 新しい Role を作ったら `groups:` にも追加してください。
 教員（PI）のプロフィールは `_pages/members.html` に直接書いてあるので、Notion には登録しないでください。
+
+### CSV からまとめて作る
+
+リポジトリ直下の `members_notion_import.csv`（Git には含めていないローカルファイル）に、上の列がそろった初期メンバー一覧があります（メールアドレスなし）。
+
+1. Notion で「インポート」→「CSV」を選び、このファイルを読み込む（新しいデータベースができる）
+2. 列の種類を変更する：**Role** → セレクト、**Order** と **Year** → 数値、**GitHub** と **Website** → URL、**Public** → チェックボックス
+3. 必要に応じて **Photo**（ファイル）と **Email**（メール）列を追加する
 
 ## 2. Notion インテグレーションを作る
 

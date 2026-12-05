@@ -35,19 +35,20 @@ NOTION_VERSION = "2025-09-03"
 PROPERTY_MAP = {
     "name": ["Name", "名前"],  # タイトル列（サイトに大きく表示される名前。英語表記推奨）
     "name_ja": ["Name (JA)", "氏名", "日本語名"],
-    "role": ["Role", "役職"],  # select（例: Associate Professor / M2 / B4 / Alumni）
+    "role": ["Role", "役職"],  # select（例: Faculty / M2 / B4 / Alumni）
+    "affiliation": ["Affiliation", "所属"],  # 研究室外のメンバーのみ（例: 創域情報学部）
     "research": ["Research Topic", "研究テーマ"],
     "email": ["Email", "メール"],
     "website": ["Website", "Webサイト"],
     "github": ["GitHub"],
-    "year": ["Year", "年度"],  # number（入学年度、卒業生は卒業年度）
+    "year": ["Year", "年度"],  # number（卒業生は卒業した年。例: 2026年3月卒 → 2026）
     "career": ["Next", "Career", "進路"],  # 卒業生のみ表示
     "order": ["Order", "表示順"],  # number（小さいほど先に表示）
     "image": ["Photo", "写真"],  # files
     "public": ["Public", "公開"],  # checkbox
 }
 
-OUTPUT_KEYS = ["name", "name_ja", "role", "research", "email", "website", "github", "image", "year", "career"]
+OUTPUT_KEYS = ["name", "name_ja", "role", "affiliation", "research", "email", "website", "github", "image", "year", "career"]
 
 
 def find_prop(props: dict, key: str) -> dict | None:

@@ -9,9 +9,39 @@ en_url: /members/
 # Notion の「Role」の値と表示セクションの対応（英語版 _pages/members.html と揃えてください）
 groups:
   - title: 教員
-    roles: [Professor, Associate Professor, Lecturer, Assistant Professor, 教授, 准教授, 講師, 助教]
+    roles:
+      [
+        Faculty,
+        Professor,
+        Associate Professor,
+        Lecturer,
+        Assistant Professor,
+        Visiting Professor,
+        Visiting Associate Professor,
+        教員,
+        教授,
+        准教授,
+        講師,
+        助教,
+        客員教授,
+        客員准教授,
+      ]
   - title: 研究員・スタッフ
-    roles: [Project Researcher, Researcher, Postdoc, Secretary, Technical Staff, 特任教員, 研究員, ポスドク, 秘書, 技術職員]
+    roles:
+      [
+        Project Researcher,
+        Researcher,
+        Visiting Researcher,
+        Postdoc,
+        Secretary,
+        Technical Staff,
+        特任教員,
+        研究員,
+        客員研究員,
+        ポスドク,
+        秘書,
+        技術職員,
+      ]
   - title: 博士課程
     roles: [D3, D2, D1, Ph.D. Student, 博士3年, 博士2年, 博士1年, 博士課程]
   - title: 修士課程
@@ -19,8 +49,32 @@ groups:
   - title: 学部生
     roles: [B4, B3, 学部4年, 学部3年]
   - title: 訪問研究者・共同研究者
-    roles: [Visiting Researcher, Research Student, Collaborator, 訪問研究者, 研究生, 共同研究員]
+    roles: [Research Student, Collaborator, 訪問研究者, 研究生, 共同研究員]
 alumni_roles: [Alumni, 卒業生]
+# Role の英語表記 → 日本語ページでの表示
+role_labels:
+  Faculty: 教員
+  Professor: 教授
+  Associate Professor: 准教授
+  Lecturer: 講師
+  Assistant Professor: 助教
+  Visiting Professor: 客員教授
+  Visiting Associate Professor: 客員准教授
+  Project Researcher: 特任研究員
+  Researcher: 研究員
+  Visiting Researcher: 客員研究員
+  Postdoc: ポスドク
+  Secretary: 秘書
+  Technical Staff: 技術職員
+  Research Student: 研究生
+  Collaborator: 共同研究員
+  D3: 博士3年
+  D2: 博士2年
+  D1: 博士1年
+  M2: 修士2年
+  M1: 修士1年
+  B4: 学部4年
+  B3: 学部3年
 pi_photo: # e.g. /assets/img/uematsu.jpg
 _styles: >
   .member-group { margin-top: 2.5rem; }
@@ -34,6 +88,7 @@ _styles: >
   .member-name-en { font-size: .8rem; color: var(--global-text-color-light); margin: 0; }
   .member-role { display: inline-block; font-size: .75rem; margin: .45rem 0; padding: .1rem .6rem; border-radius: 1rem;
     border: 1px solid var(--global-theme-color); color: var(--global-theme-color); }
+  .member-affil { font-size: .78rem; color: var(--global-text-color-light); margin: 0 0 .2rem; }
   .member-research { font-size: .85rem; margin: .3rem 0 0; color: var(--global-text-color); }
   .member-links { margin-top: .6rem; font-size: 1.05rem; }
   .member-links a { margin: 0 .3rem; color: var(--global-text-color-light); }
@@ -86,7 +141,7 @@ _styles: >
 </nav>
 
 <section class="member-group" id="pi">
-  <h2>教員</h2>
+  <h2>代表教員</h2>
   <div class="pi-card">
     {% if page.pi_photo %}
     <img class="member-photo" src="{{ page.pi_photo | relative_url }}" alt="植松 幸生" />
@@ -108,6 +163,8 @@ _styles: >
           ><i class="fa-solid fa-building-columns"></i> 研究者情報（Pure）</a
         >
         <a href="https://dept.tus.ac.jp/st-is/research/uematsu/" target="_blank" rel="noopener"><i class="fa-solid fa-flask"></i> 学科の研究室紹介</a>
+        <a href="https://github.com/alfyukio" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> alfyukio</a>
+        <a href="https://github.com/yukuemats" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> yukuemats</a>
       </div>
       <table class="pi-cv">
         <tr>
@@ -172,8 +229,10 @@ _styles: >
       {% if m.name_ja %}
       <p class="member-name-en">{{ m.name }}</p>
       {% endif %}
-      <span class="member-role">{{ m.role }}</span>
-      {% if m.research %}
+      <span class="member-role">{{ page.role_labels[m.role] | default: m.role }}</span>
+      {% if m.affiliation %}
+      <p class="member-affil">{{ m.affiliation }}</p>
+      {% endif %} {% if m.research %}
       <p class="member-research">{{ m.research }}</p>
       {% endif %} {% if m.email or m.website or m.github %}
       <div class="member-links">
@@ -190,28 +249,28 @@ _styles: >
     {% endfor %}
   </div>
 </section>
-{% endif %} {% endfor %} {% assign alumni = members | where_exp: 'm', 'page.alumni_roles contains m.role' | sort: 'year' | reverse %} {% if
-alumni.size > 0 %}
+{% endif %} {% endfor %} {% assign alumni = members | where_exp: 'm', 'page.alumni_roles contains m.role' %} {% assign alumni_by_year = alumni |
+group_by: 'year' | sort: 'name' | reverse %} {% if alumni.size > 0 %}
 <section class="member-group">
   <h2>卒業生</h2>
   <table class="alumni-table">
     <thead>
       <tr>
-        <th>年度</th>
+        <th>卒業年</th>
         <th>氏名</th>
         <th>研究テーマ</th>
         <th>進路</th>
       </tr>
     </thead>
     <tbody>
-      {% for m in alumni %}
+      {% for g in alumni_by_year %} {% for m in g.items %}
       <tr>
-        <td>{{ m.year }}</td>
+        <td>{% if m.year %}{{ m.year }}年{% endif %}</td>
         <td>{{ m.name_ja | default: m.name }}</td>
         <td>{{ m.research }}</td>
         <td>{{ m.career }}</td>
       </tr>
-      {% endfor %}
+      {% endfor %} {% endfor %}
     </tbody>
   </table>
 </section>

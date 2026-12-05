@@ -1,33 +1,377 @@
 # This file is generated from Notion by bin/notion_sync_members.py — edits here are overwritten on the next sync.
-# Edit member information in the Notion database instead. (Sample data until Notion is connected.)
+# Edit member information in the Notion database instead. (Initial data from the 2026 member list; no e-mail addresses.)
 # The PI profile is written directly in _pages/members.html, so do not add the PI to Notion.
-- name: Hanako Kenkyu
-  name_ja: 研究 花子
-  role: M2
-  research: Retrieval-augmented generation (sample)
-  email:
-  website:
-  github:
-  image:
-  year: 2025
-  career:
-- name: Taro Rika
-  name_ja: 理科 太郎
+- name: Masaaki Tsuchida
+  name_ja: 土田 正明
+  role: Visiting Associate Professor
+  affiliation: 創域情報学部
+  research: null
+  email: null
+  website: null
+  github: https://github.com/masaakitsuchida
+  image: null
+  year: null
+  career: null
+- name: Takashi Nagata
+  name_ja: 永田 隆士
+  role: Visiting Researcher
+  affiliation: 創域情報学部
+  research: null
+  email: null
+  website: null
+  github: null
+  image: null
+  year: null
+  career: null
+- name: 三笠 悠太郎
+  name_ja: null
   role: M1
-  research: Hybrid sparse/dense retrieval (sample)
-  email:
-  website:
-  github:
-  image:
-  year: 2026
-  career:
-- name: Jiro Kensaku
-  name_ja: 検索 次郎
+  affiliation: null
+  research: 一点物売買プラットフォームの動作検証を目的とした社会的シナリオに則ったデータ生成エージェントの開発
+  email: null
+  website: null
+  github: null
+  image: null
+  year: null
+  career: null
+- name: 蜂巣 巧明
+  name_ja: null
+  role: M1
+  affiliation: null
+  research: 日本法の条文検索におけるインデックスとクエリの拡張による再現率の向上
+  email: null
+  website: null
+  github: null
+  image: null
+  year: null
+  career: null
+- name: 山根 彩莉
+  name_ja: null
+  role: M1
+  affiliation: null
+  research: 理解・共感の表現による若年層の孤独感を軽減する記憶管理LLMエージェント
+  email: null
+  website: null
+  github: null
+  image: null
+  year: null
+  career: null
+- name: 伊藤 優希
+  name_ja: null
   role: B4
-  research: Query decomposition with LLMs (sample)
-  email:
-  website:
-  github:
-  image:
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: null
+  image: null
+  year: null
+  career: null
+- name: 細川 優
+  name_ja: null
+  role: B4
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: https://github.com/yufo211
+  image: null
+  year: null
+  career: null
+- name: 吉村 拓真
+  name_ja: null
+  role: B4
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: null
+  image: null
+  year: null
+  career: null
+- name: 谷津 眞海
+  name_ja: null
+  role: B4
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: null
+  image: null
+  year: null
+  career: null
+- name: 牛嶋 悠槙
+  name_ja: null
+  role: B4
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: null
+  image: null
+  year: null
+  career: null
+- name: 丸山 浩都
+  name_ja: null
+  role: B4
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: null
+  image: null
+  year: null
+  career: null
+- name: 内藤 大貴
+  name_ja: null
+  role: B4
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: https://github.com/sarada1001
+  image: null
+  year: null
+  career: null
+- name: 田野 颯
+  name_ja: null
+  role: B4
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: null
+  image: null
+  year: null
+  career: null
+- name: 武内 優
+  name_ja: null
+  role: B4
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: https://github.com/Kanikama999
+  image: null
+  year: null
+  career: null
+- name: 川口 翔太
+  name_ja: null
+  role: B4
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: null
+  image: null
+  year: null
+  career: null
+- name: Yuta Yamaguchi
+  name_ja: 山口 雄大
+  role: B4
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: https://github.com/good3gwp
+  image: null
+  year: null
+  career: null
+- name: 小泉 龍之介
+  name_ja: null
+  role: B4
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: null
+  image: null
+  year: null
+  career: null
+- name: 望月 瑛大
+  name_ja: null
+  role: B4
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: null
+  image: null
+  year: null
+  career: null
+- name: Kotaro Kumagai
+  name_ja: 熊谷 虎太朗
+  role: B4
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: https://github.com/FollowTheSun24
+  image: null
+  year: null
+  career: null
+- name: 大沼 莉奈
+  name_ja: null
+  role: B3
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: https://github.com/rinarina15
+  image: null
+  year: null
+  career: null
+- name: 金谷 龍之介
+  name_ja: null
+  role: B3
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: null
+  image: null
+  year: null
+  career: null
+- name: 北澤 泰樹
+  name_ja: null
+  role: B3
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: null
+  image: null
+  year: null
+  career: null
+- name: 木本 怜那
+  name_ja: null
+  role: B3
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: https://github.com/re-1202
+  image: null
+  year: null
+  career: null
+- name: 小林 織雅
+  name_ja: null
+  role: B3
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: https://github.com/ORCA-IRUKA-222
+  image: null
+  year: null
+  career: null
+- name: 關口 燈真
+  name_ja: null
+  role: B3
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: https://github.com/to-1024
+  image: null
+  year: null
+  career: null
+- name: 高木 和斗
+  name_ja: null
+  role: B3
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: null
+  image: null
+  year: null
+  career: null
+- name: 詫間 瑛人
+  name_ja: null
+  role: B3
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: null
+  image: null
+  year: null
+  career: null
+- name: 中澤 拓海
+  name_ja: null
+  role: B3
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: https://github.com/zawaumi
+  image: null
+  year: null
+  career: null
+- name: 森山 直人
+  name_ja: null
+  role: B3
+  affiliation: null
+  research: null
+  email: null
+  website: null
+  github: null
+  image: null
+  year: null
+  career: null
+- name: Sanshiro Samochi
+  name_ja: 佐持 三四郎
+  role: Alumni
+  affiliation: null
+  research: 大規模言語モデルによる自然言語の一階述語論理変換戦略の比較
+  email: null
+  website: null
+  github: null
+  image: null
   year: 2026
-  career:
+  career: null
+- name: Koyuki Otani
+  name_ja: 大谷 呼幸
+  role: Alumni
+  affiliation: null
+  research: LLMを用いた症例の臨床観点分解に基づく類似症例検索システム
+  email: null
+  website: null
+  github: null
+  image: null
+  year: 2026
+  career: null
+- name: Tomoyuki Shiroyama
+  name_ja: 城山 智礼
+  role: Alumni
+  affiliation: null
+  research: 複数のランダムな文書順序におけるアテンション重みの集約による位置依存性の緩和
+  email: null
+  website: null
+  github: null
+  image: null
+  year: 2026
+  career: null
+- name: 林 あいら
+  name_ja: null
+  role: Alumni
+  affiliation: null
+  research: 精度悪化事例の分析に基づく制約付きプロンプト設計による疑似参照生成型クエリ拡張の改善
+  email: null
+  website: null
+  github: null
+  image: null
+  year: 2026
+  career: null
+- name: Fu Seki
+  name_ja: 関 風優
+  role: Alumni
+  affiliation: null
+  research: LLMを用いた商品情報抽出による多国間商品価格比較システムの開発
+  email: null
+  website: null
+  github: null
+  image: null
+  year: 2026
+  career: null
