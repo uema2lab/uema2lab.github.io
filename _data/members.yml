@@ -1,0 +1,33 @@
+# This file is generated from Notion by bin/notion_sync_members.py — edits here are overwritten on the next sync.
+# Edit member information in the Notion database instead. (Sample data until Notion is connected.)
+# The PI profile is written directly in _pages/members.html, so do not add the PI to Notion.
+- name: Hanako Kenkyu
+  name_ja: 研究 花子
+  role: M2
+  research: Retrieval-augmented generation (sample)
+  email:
+  website:
+  github:
+  image:
+  year: 2025
+  career:
+- name: Taro Rika
+  name_ja: 理科 太郎
+  role: M1
+  research: Hybrid sparse/dense retrieval (sample)
+  email:
+  website:
+  github:
+  image:
+  year: 2026
+  career:
+- name: Jiro Kensaku
+  name_ja: 検索 次郎
+  role: B4
+  research: Query decomposition with LLMs (sample)
+  email:
+  website:
+  github:
+  image:
+  year: 2026
+  career:

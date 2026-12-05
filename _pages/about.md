@@ -1,34 +1,97 @@
 ---
 layout: about
-title: about
+title: home
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: >
+  Information Retrieval &amp; Large-Scale Data Lab<br>
+  Department of Information Science and Technology, Faculty of Information Science and Technology,
+  <a href="https://www.tus.ac.jp/en/" target="_blank" rel="noopener">Tokyo University of Science</a>
 
-profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
-
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: true # papers marked selected={true} in _bibliography/papers.bib
+social: true # contact icons at the bottom of the page
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
-
-latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  scrollable: true
+  limit: 5 # number of news items shown on the home page
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+<style>
+  .lab-lead { font-size: 1.15rem; line-height: 1.75; }
+  .lab-keywords { margin: 1rem 0 1.5rem; }
+  .lab-keywords span { display: inline-block; margin: 0 .35rem .45rem 0; padding: .15rem .7rem; border-radius: 1rem; font-size: .8rem;
+    border: 1px solid var(--global-theme-color); color: var(--global-theme-color); }
+  .pillar-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; margin: 1rem 0 2rem; }
+  .pillar { display: block; padding: 1rem 1.1rem; border-radius: .6rem; border: 1px solid var(--global-divider-color);
+    background: var(--global-card-bg-color); color: var(--global-text-color) !important; text-decoration: none !important; transition: border-color .15s; }
+  .pillar:hover { border-color: var(--global-theme-color); }
+  .pillar .pillar-icon { font-size: 1.5rem; color: var(--global-theme-color); }
+  .pillar h3 { font-size: 1.02rem; margin: .45rem 0 .35rem; font-weight: 600; }
+  .pillar p { font-size: .85rem; margin: 0; color: var(--global-text-color-light); }
+  .highlight-list { padding-left: 1.1rem; }
+  .highlight-list li { margin-bottom: .5rem; }
+</style>
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+<p class="lab-lead">
+We study how to <strong>find the right information in massive data and present it in the right form</strong>.
+Our core field is <strong>information retrieval (IR)</strong> &mdash; from the indexing and ranking algorithms inside search engines
+to <strong>retrieval-augmented generation (RAG)</strong>, where search grounds the answers of large language models in evidence.
+We take a practical approach that spans algorithms, systems, and real applications.
+</p>
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+<div class="lab-keywords">
+  <span>Information Retrieval</span><span>Retrieval-Augmented Generation</span><span>Search Engines</span>
+  <span>Hybrid Sparse/Dense Retrieval</span><span>Question Answering</span><span>Large-Scale Data Mining</span><span>Generative AI</span>
+</div>
+
+## Research
+
+<div class="pillar-grid">
+  <a class="pillar" href="{{ '/projects/1_rag/' | relative_url }}">
+    <div class="pillar-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+    <h3>Retrieval-Augmented Generation</h3>
+    <p>Selecting a minimal yet sufficient set of evidence so that LLM answers are complete and grounded.</p>
+  </a>
+  <a class="pillar" href="{{ '/projects/2_scientific_qa/' | relative_url }}">
+    <div class="pillar-icon"><i class="fa-solid fa-book-open-reader"></i></div>
+    <h3>Evidence-Grounded QA</h3>
+    <p>Retrieving, relating, and reading scientific papers to answer questions with traceable evidence.</p>
+  </a>
+  <a class="pillar" href="{{ '/projects/3_search_engines/' | relative_url }}">
+    <div class="pillar-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+    <h3>Search Engines &amp; Indexing</h3>
+    <p>Fast, compact, and accurate full-text search: inverted indexes, proximity scoring, and ranking.</p>
+  </a>
+  <a class="pillar" href="{{ '/projects/4_data_mining/' | relative_url }}">
+    <div class="pillar-icon"><i class="fa-solid fa-chart-line"></i></div>
+    <h3>Large-Scale Data Mining</h3>
+    <p>Turning user behavior and operational data into detection, forecasting, and decision support.</p>
+  </a>
+</div>
+
+## Highlights
+
+<ul class="highlight-list">
+  <li>
+    <strong>TREC 2025 RAG Track</strong> &mdash; We participated with <em>Keystone-Docs RAG</em>, a coverage-aware method that decomposes a
+    narrative into sub-questions and augments generation with a small set of “keystone” documents.
+    <a href="https://trec.nist.gov/pubs/trec34/papers/tus.rag.pdf" target="_blank" rel="noopener">[paper]</a>
+  </li>
+  <li>
+    <strong>GroundLM 2026 (ACL workshop)</strong> &mdash; <em>Lit3R: Retrieve&ndash;Relate&ndash;Read</em> for evidence-grounded question answering over
+    scientific literature, ranked 4th end-to-end in the LitTraceQA shared task.
+    <a href="https://aclanthology.org/2026.groundlm-1.89/" target="_blank" rel="noopener">[paper]</a>
+  </li>
+</ul>
+
+## Principal Investigator
+
+**Yukio Uematsu**, Ph.D. &mdash; Associate Professor.
+Before joining Tokyo University of Science, he spent two decades on search and data science in industry and academia:
+NTT laboratories, a visiting scholarship at the Stanford InfoLab (Prof. Hector Garcia-Molina), Nokia, and the Digital Agency of Japan.
+[Full profile &rarr;]({{ '/members/' | relative_url }}#pi)
+
+## News
+
+{% include news.liquid limit=true %}
+
+<p><a href="{{ '/news/' | relative_url }}">All news &rarr;</a></p>
