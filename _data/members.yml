@@ -9,12 +9,12 @@
   email: null
   website: null
   links:
-  - label: Researchmap
-    url: https://researchmap.jp/m-tsuchida
-    icon: fa-solid fa-book-open
-  - label: Google Scholar
-    url: https://scholar.google.com/citations?user=-GTT0cIAAAAJ&hl=en
-    icon: fa-solid fa-graduation-cap 
+    - label: Researchmap
+      url: https://researchmap.jp/m-tsuchida
+      icon: fa-solid fa-book-open
+    - label: Google Scholar
+      url: https://scholar.google.com/citations?user=-GTT0cIAAAAJ&hl=en
+      icon: fa-solid fa-graduation-cap
   github: https://github.com/masaakitsuchida
   image: null
   year: null

@@ -229,7 +229,9 @@ _styles: >
         {% endif %} {% if m.website %}
         <a href="{{ m.website }}" title="Website" aria-label="Website" target="_blank" rel="noopener"><i class="fa-solid fa-house"></i></a>
         {% endif %} {% for link in member_links %}
-        <a href="{{ link.url | escape }}" title="{{ link.label | escape }}" aria-label="{{ link.label | escape }}" target="_blank" rel="noopener"><i class="{{ link.icon | default: 'fa-solid fa-link' | escape }}"></i></a>
+        <a href="{{ link.url | escape }}" title="{{ link.label | escape }}" aria-label="{{ link.label | escape }}" target="_blank" rel="noopener"
+          ><i class="{{ link.icon | default: 'fa-solid fa-link' | escape }}"></i
+        ></a>
         {% endfor %} {% if m.github %}
         <a href="{{ m.github }}" title="GitHub" aria-label="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
         {% endif %}
