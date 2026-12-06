@@ -172,13 +172,15 @@ _styles: >
       <p class="member-affil">{{ m.affiliation }}</p>
       {% endif %} {% if m.research %}
       <p class="member-research">{{ m.research }}</p>
-      {% endif %} {% if m.email or m.website or m.github %}
+      {% endif %} {% assign member_links = m.links | default: empty %} {% if m.email or m.website or m.github or member_links.size > 0 %}
       <div class="member-links">
         {% if m.email %}
         <a href="mailto:{{ m.email }}" title="Email" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
         {% endif %} {% if m.website %}
         <a href="{{ m.website }}" title="Website" aria-label="Website" target="_blank" rel="noopener"><i class="fa-solid fa-house"></i></a>
-        {% endif %} {% if m.github %}
+        {% endif %} {% for link in member_links %}
+        <a href="{{ link.url | escape }}" title="{{ link.label | escape }}" aria-label="{{ link.label | escape }}" target="_blank" rel="noopener"><i class="{{ link.icon | default: 'fa-solid fa-link' | escape }}"></i></a>
+        {% endfor %} {% if m.github %}
         <a href="{{ m.github }}" title="GitHub" aria-label="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
         {% endif %}
       </div>
