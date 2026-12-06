@@ -1,6 +1,6 @@
-# This file is generated from Notion by bin/notion_sync_members.py — edits here are overwritten on the next sync.
-# Edit member information in the Notion database instead. (Initial data from the 2026 member list; no e-mail addresses.)
-# The PI profile is written directly in _pages/members.html, so do not add the PI to Notion.
+# Notion sync is currently inactive. Maintain member records in this file; see docs/MEMBERS.md.
+# If Notion sync is restored, update its script first: a successful sync replaces this file and currently drops custom links.
+# The PI profile is written directly in _pages/members.html and _pages/ja/members.html.
 - name: Masaaki Tsuchida
   name_ja: 土田 正明
   role: Visiting Associate Professor
@@ -8,6 +8,13 @@
   research: null
   email: null
   website: null
+  links:
+    - label: Researchmap
+      url: https://researchmap.jp/m-tsuchida
+      icon: fa-solid fa-book-open
+    - label: Google Scholar
+      url: https://scholar.google.com/citations?user=-GTT0cIAAAAJ&hl=en
+      icon: fa-solid fa-graduation-cap
   github: https://github.com/masaakitsuchida
   image: null
   year: null
