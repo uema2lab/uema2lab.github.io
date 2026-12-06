@@ -1,0 +1,31 @@
+---
+layout: page
+title: ニュース
+permalink: /ja/news.html
+description: 研究室からのお知らせ
+nav: false
+lang: ja
+en_url: /news/
+# used to unwrap news paragraphs (kept here so Prettier does not parse them as HTML)
+p_open: "<p>"
+p_close: "</p>"
+---
+
+<nav class="ja-subnav" aria-label="日本語ページ">
+  {% for l in site.data.ja_nav %}
+  <a href="{{ l.url | relative_url }}" class="{% if page.url == l.url %}active{% endif %}">{{ l.title }}</a>
+  {% endfor %}
+  <a class="lang-en" href="{{ page.en_url | default: '/' | relative_url }}" lang="en"><i class="fa-solid fa-globe"></i> English</a>
+</nav>
+
+<ul class="lab-news-list">
+  {% assign news = site.news | reverse %} {% for item in news %}
+  <li>
+    <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%Y.%m.%d' }}</time>
+    <div class="lab-news-text">
+      {% if item.ja %}{% assign txt = item.ja | markdownify %}{% else %}{% assign txt = item.content %}{% endif %} {{ txt | remove: page.p_open |
+      remove: page.p_close | emojify }}
+    </div>
+  </li>
+  {% endfor %}
+</ul>

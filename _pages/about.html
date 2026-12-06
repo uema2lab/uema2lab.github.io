@@ -9,6 +9,9 @@ search_queries:
   - ground LLM answers in documents
   - find the right article in Japanese law
   - retrieve knowledge, serve the world
+# used to unwrap news paragraphs (kept here so Prettier does not parse them as HTML)
+p_open: "<p>"
+p_close: "</p>"
 ---
 
 <section class="lab-hero lab-bleed" aria-label="Uematsu Laboratory">
@@ -27,10 +30,18 @@ search_queries:
         We advance information retrieval &mdash; from the search engines behind everyday queries to retrieval-augmented generation for large language
         models &mdash; so that the right knowledge, grounded in evidence, reaches everyone who needs it.
       </p>
-      <div class="lab-search" role="img" aria-label="Example search queries">
-        <i class="fa-solid fa-magnifying-glass"></i>
-        <span class="lab-search-text" data-queries="{{ page.search_queries | join: '|' | escape }}">{{ page.search_queries | first }}</span>
-      </div>
+      <form class="lab-search" role="search" data-queries="{{ page.search_queries | join: '|' | escape }}">
+        <button type="submit" class="lab-search-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <input
+          type="search"
+          class="lab-search-input"
+          name="q"
+          autocomplete="off"
+          aria-label="Search this site"
+          placeholder="{{ page.search_queries | first | escape }}"
+        />
+        <span class="lab-search-hint" aria-hidden="true">Enter</span>
+      </form>
     </div>
   </div>
 </section>
@@ -49,13 +60,7 @@ search_queries:
     {% assign news = site.news | reverse %} {% for item in news limit: 4 %}
     <li>
       <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%Y.%m.%d' }}</time>
-      <div class="lab-news-text">
-        {% if item.inline %} {{ item.content | remove: '
-        <p>' | remove: '</p>
-        ' | emojify }} {% else %}
-        <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
-        {% endif %}
-      </div>
+      <div class="lab-news-text">{% assign txt = item.content %} {{ txt | remove: page.p_open | remove: page.p_close | emojify }}</div>
     </li>
     {% endfor %}
   </ul>
@@ -217,32 +222,5 @@ search_queries:
   </div>
 </section>
 
-<script>
-  (function () {
-    var el = document.querySelector(".lab-search-text");
-    if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    var qs = (el.getAttribute("data-queries") || "").split("|").filter(Boolean);
-    var qi = 0,
-      ci = qs[0].length,
-      del = true;
-    function tick() {
-      if (del) {
-        ci--;
-        if (ci <= 0) {
-          del = false;
-          qi = (qi + 1) % qs.length;
-        }
-      } else {
-        ci++;
-        if (ci >= qs[qi].length) {
-          del = true;
-          el.textContent = qs[qi];
-          return setTimeout(tick, 2200);
-        }
-      }
-      el.textContent = qs[qi].slice(0, Math.max(ci, 0));
-      setTimeout(tick, del ? 28 : 55);
-    }
-    setTimeout(tick, 2600);
-  })();
-</script>
+<script src="{{ '/assets/js/lab-search-data.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/lab-search.js' | relative_url }}" defer></script>

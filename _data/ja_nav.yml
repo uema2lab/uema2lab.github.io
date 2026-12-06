@@ -1,6 +1,8 @@
 # 日本語ページ上部のサブナビゲーション（_pages/ja/*）
 - title: ホーム
   url: /ja/
+- title: ニュース
+  url: /ja/news.html
 - title: 研究内容
   url: /ja/research.html
 - title: メンバー

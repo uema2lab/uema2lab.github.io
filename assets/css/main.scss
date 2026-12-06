@@ -324,11 +324,45 @@ html[data-theme="dark"] .lab-hero-title span {
   font-size: 0.95rem;
   color: #fff;
 }
-.lab-search i {
-  opacity: 0.85;
+.lab-search:focus-within {
+  border-color: rgba(255, 255, 255, 0.8);
+  background: rgba(255, 255, 255, 0.2);
 }
-.lab-search .lab-search-text {
+.lab-search-btn {
+  flex: none;
+  padding: 0;
+  border: 0;
+  background: none;
   color: #fff;
+  cursor: pointer;
+  opacity: 0.9;
+}
+.lab-search-input {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+}
+.lab-search-input::placeholder {
+  color: rgba(255, 255, 255, 0.8);
+}
+.lab-search-input::-webkit-search-cancel-button {
+  filter: invert(1);
+}
+.lab-search-hint {
+  flex: none;
+  font-family: var(--lab-font-head);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  padding: 0.15rem 0.45rem;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 4px;
+  opacity: 0.75;
 }
 .lab-search-text::after {
   content: "";
@@ -636,4 +670,9 @@ html[data-theme="dark"] .lab-hero-title span {
   .lab-search-text::after {
     animation: none;
   }
+}
+
+/* PI portrait on the members pages: keep the face inside the circle */
+.pi-card .member-photo {
+  object-position: 50% 28%;
 }
