@@ -1,0 +1,248 @@
+---
+layout: default
+title: home
+permalink: /
+description: Uematsu Laboratory, Tokyo University of Science — information retrieval, retrieval-augmented generation, and large-scale data mining.
+search_queries:
+  - which papers support this answer?
+  - minimal yet sufficient evidence for RAG
+  - ground LLM answers in documents
+  - find the right article in Japanese law
+  - retrieve knowledge, serve the world
+---
+
+<section class="lab-hero lab-bleed" aria-label="Uematsu Laboratory">
+  <div class="lab-hero-rail" aria-hidden="true">
+    <span class="lab-hero-rail-label">Uematsu Laboratory, Tokyo University of Science</span>
+    <span class="lab-hero-scroll"><span>SCROLL</span></span>
+  </div>
+  <div class="lab-hero-media">
+    <div class="lab-hero-body">
+      <p class="lab-hero-kicker">Information Retrieval &middot; Tokyo University of Science</p>
+      <h1 class="lab-hero-title" lang="en">
+        <span>Retrieve knowledge.</span><br />
+        <span>Serve the world.</span>
+      </h1>
+      <p class="lab-hero-lead">
+        We advance information retrieval &mdash; from the search engines behind everyday queries to retrieval-augmented generation for large language
+        models &mdash; so that the right knowledge, grounded in evidence, reaches everyone who needs it.
+      </p>
+      <div class="lab-search" role="img" aria-label="Example search queries">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <span class="lab-search-text" data-queries="{{ page.search_queries | join: '|' | escape }}">{{ page.search_queries | first }}</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<p class="lang-ja" style="text-align: right; font-size: 0.85rem; margin: -2.5rem 0 1rem">
+  <a href="{{ '/ja/' | relative_url }}" lang="ja"><i class="fa-solid fa-globe"></i> 日本語</a>
+</p>
+
+<section class="lab-section lab-news">
+  <div class="lab-head">
+    <h2>News</h2>
+    <p>Latest updates</p>
+    <a class="lab-readmore" href="{{ '/news/' | relative_url }}">Read more</a>
+  </div>
+  <ul class="lab-news-list">
+    {% assign news = site.news | reverse %} {% for item in news limit: 4 %}
+    <li>
+      <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%Y.%m.%d' }}</time>
+      <div class="lab-news-text">
+        {% if item.inline %} {{ item.content | remove: '
+        <p>' | remove: '</p>
+        ' | emojify }} {% else %}
+        <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+        {% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="lab-section lab-split lab-split--left">
+  <div
+    class="lab-split-media"
+    style="background-image: url('{{ '/assets/img/campus/library.webp' | relative_url }}')"
+    role="img"
+    aria-label="Campus library building"
+  ></div>
+  <div class="lab-split-text">
+    <div class="lab-head">
+      <h2>About</h2>
+      <p>What we do</p>
+    </div>
+    <p>
+      Information retrieval is how people find their way through an ever-growing ocean of data. We study how to
+      <strong>find the right information in massive data and present it in the right form</strong>.
+    </p>
+    <p>
+      Our work spans the whole IR stack: indexing and ranking inside search engines, retrieval that grounds large language models in evidence,
+      question answering with traceable sources, and mining of large-scale behavioral data. We test our ideas on shared benchmarks such as TREC and
+      bring them to real services.
+    </p>
+    <ul class="lab-tags">
+      <li>Information Retrieval</li>
+      <li>RAG</li>
+      <li>Search Engines</li>
+      <li>Question Answering</li>
+      <li>Data Mining</li>
+      <li>Generative AI</li>
+    </ul>
+    <a class="lab-readmore" href="{{ '/research/' | relative_url }}">Read more</a>
+  </div>
+</section>
+
+<section class="lab-band lab-bleed" style="background-image: url('{{ '/assets/img/campus/escalator-band.webp' | relative_url }}')">
+  <div class="lab-band-inner">
+    <div class="lab-head">
+      <h2>Research</h2>
+      <p>Four directions, one question: how do we find what matters?</p>
+    </div>
+    <div class="lab-cards">
+      <a class="lab-card" href="{{ '/projects/1_rag/' | relative_url }}">
+        <span class="lab-card-num">01</span>
+        <h3>Retrieval-Augmented Generation</h3>
+        <p>Selecting a minimal yet sufficient set of evidence so that LLM answers are complete and grounded.</p>
+      </a>
+      <a class="lab-card" href="{{ '/projects/2_scientific_qa/' | relative_url }}">
+        <span class="lab-card-num">02</span>
+        <h3>Evidence-Grounded QA</h3>
+        <p>Retrieving, relating, and reading scientific papers and statutes to answer questions with traceable sources.</p>
+      </a>
+      <a class="lab-card" href="{{ '/projects/3_search_engines/' | relative_url }}">
+        <span class="lab-card-num">03</span>
+        <h3>Search Engines &amp; Ranking</h3>
+        <p>Indexing, query expansion, and reranking for fast, compact, and accurate search.</p>
+      </a>
+      <a class="lab-card" href="{{ '/projects/4_data_mining/' | relative_url }}">
+        <span class="lab-card-num">04</span>
+        <h3>Large-Scale Data Mining</h3>
+        <p>Turning user behavior and operational data into detection, forecasting, and decisions.</p>
+      </a>
+    </div>
+    <a class="lab-readmore" href="{{ '/research/' | relative_url }}">Read more</a>
+  </div>
+</section>
+
+<section class="lab-section">
+  <div class="lab-head">
+    <h2>Highlights</h2>
+    <p>Recent results</p>
+  </div>
+  <ol class="lab-highlights">
+    <li>
+      <strong>IMCOM 2027</strong> &mdash; <em>GenQER</em>: strategy selection versus integration for generative query expansion and reranking (to
+      appear).
+    </li>
+    <li>
+      <strong>LitTraceQA shared task, 3rd place</strong> (GroundLM 2026 at EMNLP 2026) with <em>Lit3R</em>, evidence-grounded QA over scientific
+      literature.
+    </li>
+    <li><strong>TREC 2025 RAG Track</strong> &mdash; <em>Keystone-Docs RAG</em>, coverage-aware few-document augmentation.</li>
+    <li><strong>LawQA-JP</strong> &mdash; a multiple-choice QA dataset on Japanese statutes (NLP 2025, 2026).</li>
+    <li><strong>Student awards</strong> &mdash; IPSJ Student Encouragement Award &times; 2 and a JPHACKS 2026 Sponsor Award.</li>
+  </ol>
+  <a class="lab-readmore" href="{{ '/activities/' | relative_url }}">Awards &amp; talks</a>
+</section>
+
+{% assign current_members = site.data.members | where_exp: 'm', "m.role != 'Alumni'" %}
+<section class="lab-section lab-split lab-split--right">
+  <div
+    class="lab-split-media"
+    style="background-image: url('{{ '/assets/img/campus/aerial-path.webp' | relative_url }}')"
+    role="img"
+    aria-label="Campus path"
+  ></div>
+  <div class="lab-split-text">
+    <div class="lab-head">
+      <h2>People</h2>
+      <p>Members</p>
+    </div>
+    <p>
+      Led by <strong>Yukio Uematsu</strong>, Associate Professor, who spent two decades on search and data science at NTT, the Stanford InfoLab,
+      Nokia, and the Digital Agency of Japan. The lab has {{ current_members.size }} researchers and students working on search and data.
+    </p>
+    <a class="lab-readmore" href="{{ '/members/' | relative_url }}">Read more</a>
+  </div>
+</section>
+
+<section class="lab-section">
+  <div class="lab-head">
+    <h2>Publications</h2>
+    <p>Selected papers</p>
+  </div>
+  {% include selected_papers.liquid %}
+  <a class="lab-readmore" href="{{ '/publications/' | relative_url }}">Read more</a>
+</section>
+
+<section class="lab-section lab-split lab-split--left">
+  <div
+    class="lab-split-media"
+    style="background-image: url('{{ '/assets/img/campus/sakura.webp' | relative_url }}')"
+    role="img"
+    aria-label="Cherry blossoms on campus"
+  ></div>
+  <div class="lab-split-text">
+    <div class="lab-head">
+      <h2>Join Us</h2>
+      <p>For prospective students</p>
+    </div>
+    <p>
+      Curious about how search works, and want to build systems people actually use? We welcome students who enjoy programming, reading papers, and
+      testing ideas on real data &mdash; no prior research experience needed.
+    </p>
+    <a class="lab-readmore" href="{{ '/join/' | relative_url }}">Read more</a>
+  </div>
+</section>
+
+<section class="lab-band lab-bleed" style="background-image: url('{{ '/assets/img/campus/communication.webp' | relative_url }}')">
+  <div class="lab-band-inner lab-access">
+    <div>
+      <div class="lab-head">
+        <h2>Access</h2>
+        <p>Noda Campus</p>
+      </div>
+      <address>
+        Tokyo University of Science, Noda Campus<br />
+        2641 Yamazaki, Noda, Chiba 278-8510, Japan<br />
+        5 min walk from Unga Station (Tobu Urban Park Line)
+      </address>
+      <a class="lab-readmore" href="{{ '/contact/' | relative_url }}">Read more</a>
+    </div>
+    <div class="social">
+      <div class="contact-icons">{% social_links %}</div>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    var el = document.querySelector(".lab-search-text");
+    if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var qs = (el.getAttribute("data-queries") || "").split("|").filter(Boolean);
+    var qi = 0,
+      ci = qs[0].length,
+      del = true;
+    function tick() {
+      if (del) {
+        ci--;
+        if (ci <= 0) {
+          del = false;
+          qi = (qi + 1) % qs.length;
+        }
+      } else {
+        ci++;
+        if (ci >= qs[qi].length) {
+          del = true;
+          el.textContent = qs[qi];
+          return setTimeout(tick, 2200);
+        }
+      }
+      el.textContent = qs[qi].slice(0, Math.max(ci, 0));
+      setTimeout(tick, del ? 28 : 55);
+    }
+    setTimeout(tick, 2600);
+  })();
+</script>

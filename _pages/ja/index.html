@@ -1,0 +1,250 @@
+---
+layout: default
+title: 日本語
+permalink: /ja/
+nav: true
+nav_order: 8
+lang: ja
+en_url: /
+description: 東京理科大学 植松研究室 — 情報検索、検索拡張生成（RAG）、大規模データマイニングの研究室です。
+search_queries:
+  - この回答を支える論文はどれ？
+  - RAG に必要十分な根拠文書を選ぶ
+  - LLM の回答を文書で根拠づける
+  - 日本の法令から該当する条文を探す
+  - 情報検索で、世界に貢献する
+---
+
+<section class="lab-hero lab-bleed" aria-label="植松研究室">
+  <div class="lab-hero-rail" aria-hidden="true">
+    <span class="lab-hero-rail-label">Uematsu Laboratory, Tokyo University of Science</span>
+    <span class="lab-hero-scroll"><span>SCROLL</span></span>
+  </div>
+  <div class="lab-hero-media">
+    <div class="lab-hero-body">
+      <p class="lab-hero-kicker">東京理科大学 創域情報学部 情報理工学科 &middot; 植松研究室</p>
+      <h1 class="lab-hero-title">
+        <span>情報検索で、</span><br />
+        <span>世界に貢献する。</span>
+      </h1>
+      <p class="lab-hero-lead">
+        検索エンジンから、大規模言語モデルを支える検索拡張生成（RAG）まで。必要な人に、必要な知識を、確かな根拠とともに届ける技術を研究しています。
+      </p>
+      <div class="lab-search" role="img" aria-label="検索クエリの例">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <span class="lab-search-text" data-queries="{{ page.search_queries | join: '|' | escape }}">{{ page.search_queries | first }}</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<nav class="ja-subnav" aria-label="日本語ページ">
+  {% for l in site.data.ja_nav %}
+  <a href="{{ l.url | relative_url }}" class="{% if page.url == l.url %}active{% endif %}">{{ l.title }}</a>
+  {% endfor %}
+  <a class="lang-en" href="{{ page.en_url | default: '/' | relative_url }}" lang="en"><i class="fa-solid fa-globe"></i> English</a>
+</nav>
+
+<section class="lab-section lab-news">
+  <div class="lab-head">
+    <h2>News</h2>
+    <p>ニュース</p>
+    <a class="lab-readmore" href="{{ '/news/' | relative_url }}">Read more</a>
+  </div>
+  <ul class="lab-news-list">
+    {% assign news = site.news | reverse %} {% for item in news limit: 4 %}
+    <li>
+      <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%Y.%m.%d' }}</time>
+      <div class="lab-news-text">
+        {% if item.inline %} {{ item.content | remove: '
+        <p>' | remove: '</p>
+        ' | emojify }} {% else %}
+        <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+        {% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="lab-section lab-split lab-split--left">
+  <div
+    class="lab-split-media"
+    style="background-image: url('{{ '/assets/img/campus/library.webp' | relative_url }}')"
+    role="img"
+    aria-label="キャンパスの図書館棟"
+  ></div>
+  <div class="lab-split-text">
+    <div class="lab-head">
+      <h2>About</h2>
+      <p>研究室について</p>
+    </div>
+    <p>
+      情報検索は、増え続けるデータの海の中で、人が必要な情報にたどり着くための技術です。植松研究室では、<strong>大規模データから必要な情報を見つけ出し、適切な形で提示する技術</strong>を研究しています。
+    </p>
+    <p>
+      検索エンジンの索引・ランキング、LLM
+      の回答を根拠づける検索、出典を示す質問応答、大規模な行動データのマイニングまで、情報検索の技術全体を対象に、TREC
+      などの国際的な評価型ワークショップで手法を検証し、実際のサービスへとつなげています。
+    </p>
+    <ul class="lab-tags">
+      <li>情報検索</li>
+      <li>RAG</li>
+      <li>検索エンジン</li>
+      <li>質問応答</li>
+      <li>データマイニング</li>
+      <li>生成 AI</li>
+    </ul>
+    <a class="lab-readmore" href="{{ '/ja/research.html' | relative_url }}">Read more</a>
+  </div>
+</section>
+
+<section class="lab-band lab-bleed" style="background-image: url('{{ '/assets/img/campus/escalator-band.webp' | relative_url }}')">
+  <div class="lab-band-inner">
+    <div class="lab-head">
+      <h2>Research</h2>
+      <p>研究内容 &mdash; 4つのアプローチで「本当に必要な情報」に迫る</p>
+    </div>
+    <div class="lab-cards">
+      <a class="lab-card" href="{{ '/ja/research.html' | relative_url }}#rag">
+        <span class="lab-card-num">01</span>
+        <h3>検索拡張生成（RAG）</h3>
+        <p>LLM が正確で根拠のある回答を生成できるよう、必要十分な文書を選び出す。</p>
+      </a>
+      <a class="lab-card" href="{{ '/ja/research.html' | relative_url }}#qa">
+        <span class="lab-card-num">02</span>
+        <h3>根拠に基づく質問応答</h3>
+        <p>学術論文や法令を検索・関連付け・読解し、出典を示しながら質問に答える。</p>
+      </a>
+      <a class="lab-card" href="{{ '/ja/research.html' | relative_url }}#search">
+        <span class="lab-card-num">03</span>
+        <h3>検索エンジンとランキング</h3>
+        <p>索引、クエリ拡張、リランキングによる、高速・省メモリで高精度な検索。</p>
+      </a>
+      <a class="lab-card" href="{{ '/ja/research.html' | relative_url }}#mining">
+        <span class="lab-card-num">04</span>
+        <h3>大規模データマイニング</h3>
+        <p>ユーザ行動データや運用データから、検知・予測・意思決定支援を行う。</p>
+      </a>
+    </div>
+    <a class="lab-readmore" href="{{ '/ja/research.html' | relative_url }}">Read more</a>
+  </div>
+</section>
+
+<section class="lab-section">
+  <div class="lab-head">
+    <h2>Highlights</h2>
+    <p>トピックス</p>
+  </div>
+  <ol class="lab-highlights">
+    <li>生成型クエリ拡張とリランキングに関する論文 <em>GenQER</em> が <strong>IMCOM 2027</strong>（台北、2027年1月）に採択されました。</li>
+    <li>
+      学術論文に対する根拠付き質問応答システム <em>Lit3R</em> が、EMNLP 2026 の国際 AI
+      コンペティション「LitTraceQA」で<strong>第3位</strong>に入賞しました。
+    </li>
+    <li><strong>TREC 2025 RAG トラック</strong>に参加し、少数の「キーストーン文書」で生成を補強する <em>Keystone-Docs RAG</em> を提案しました。</li>
+    <li>日本の法令に関する多肢選択式質問応答データセット <em>LawQA-JP</em> を、言語処理学会年次大会で2年連続発表しました。</li>
+    <li>情報処理学会 全国大会で学生奨励賞を2件、JPHACKS 2026 でスポンサー賞を受賞しました。</li>
+  </ol>
+  <a class="lab-readmore" href="{{ '/ja/activities.html' | relative_url }}">受賞・講演</a>
+</section>
+
+{% assign current_members = site.data.members | where_exp: 'm', "m.role != 'Alumni'" %}
+<section class="lab-section lab-split lab-split--right">
+  <div
+    class="lab-split-media"
+    style="background-image: url('{{ '/assets/img/campus/aerial-path.webp' | relative_url }}')"
+    role="img"
+    aria-label="キャンパスの小道"
+  ></div>
+  <div class="lab-split-text">
+    <div class="lab-head">
+      <h2>People</h2>
+      <p>メンバー</p>
+    </div>
+    <p>
+      代表は<strong>植松 幸生</strong>准教授。NTT、スタンフォード大学
+      InfoLab、ノキア、デジタル庁で約20年にわたり検索とデータサイエンスに携わってきました。現在 {{ current_members.size }}
+      名の研究員・学生が、検索とデータの研究に取り組んでいます。
+    </p>
+    <a class="lab-readmore" href="{{ '/ja/members.html' | relative_url }}">Read more</a>
+  </div>
+</section>
+
+<section class="lab-section">
+  <div class="lab-head">
+    <h2>Publications</h2>
+    <p>主な業績</p>
+  </div>
+  {% include selected_papers.liquid %}
+  <a class="lab-readmore" href="{{ '/ja/publications.html' | relative_url }}">Read more</a>
+</section>
+
+<section class="lab-section lab-split lab-split--left">
+  <div
+    class="lab-split-media"
+    style="background-image: url('{{ '/assets/img/campus/sakura.webp' | relative_url }}')"
+    role="img"
+    aria-label="キャンパスの桜"
+  ></div>
+  <div class="lab-split-text">
+    <div class="lab-head">
+      <h2>Join Us</h2>
+      <p>配属希望の方へ</p>
+    </div>
+    <p>
+      「検索はどうやって動いているのか」に興味があり、実際に使われるシステムを作りたい人を歓迎します。研究経験は問いません。プログラミングが好きで、論文を読み、実際のデータで手を動かすことを楽しめる人を待っています。
+    </p>
+    <a class="lab-readmore" href="{{ '/ja/join.html' | relative_url }}">Read more</a>
+  </div>
+</section>
+
+<section class="lab-band lab-bleed" style="background-image: url('{{ '/assets/img/campus/communication.webp' | relative_url }}')">
+  <div class="lab-band-inner lab-access">
+    <div>
+      <div class="lab-head">
+        <h2>Access</h2>
+        <p>アクセス</p>
+      </div>
+      <address>
+        〒278-8510 千葉県野田市山崎2641<br />
+        東京理科大学 野田キャンパス<br />
+        東武アーバンパークライン「運河」駅より徒歩5分
+      </address>
+      <a class="lab-readmore" href="{{ '/ja/contact.html' | relative_url }}">Read more</a>
+    </div>
+    <div class="social">
+      <div class="contact-icons">{% social_links %}</div>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    var el = document.querySelector(".lab-search-text");
+    if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var qs = (el.getAttribute("data-queries") || "").split("|").filter(Boolean);
+    var qi = 0,
+      ci = qs[0].length,
+      del = true;
+    function tick() {
+      if (del) {
+        ci--;
+        if (ci <= 0) {
+          del = false;
+          qi = (qi + 1) % qs.length;
+        }
+      } else {
+        ci++;
+        if (ci >= qs[qi].length) {
+          del = true;
+          el.textContent = qs[qi];
+          return setTimeout(tick, 2200);
+        }
+      }
+      el.textContent = qs[qi].slice(0, Math.max(ci, 0));
+      setTimeout(tick, del ? 40 : 90);
+    }
+    setTimeout(tick, 2600);
+  })();
+</script>
