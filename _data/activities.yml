@@ -25,15 +25,6 @@ awards:
     ja: >-
       <strong>情報処理学会 第88回全国大会 学生奨励賞</strong>（2件）。大谷 呼幸（学部4年）「LLMを用いた症例の臨床観点分解に基づく類似症例検索システム」、山根 彩莉（学部4年）「若年層の孤独感を軽減する理解・共感の表現のための記憶管理LLMエージェント」
     url: https://www.tus.ac.jp/today/archive/20260327_9834.html
-  - date: 2008
-    en: >
-      <strong>WebDB Forum 2008 &mdash; Sponsor Award</strong> (Blog Watcher Award).
-      Yoshihiko Suhara, Yukio Uematsu, Takafumi Inoue, Ryoji Kataoka (NTT Cyber Solutions Laboratories),
-      “Spammer detection based on tagging behavior of social bookmarking users” (title translated).
-    ja: >-
-      <strong>WebDB Forum 2008 企業賞（ブログウオッチャー賞）</strong>。数原 良彦、植松 幸生、井上 孝史、片岡 良治（NTTサイバーソリューション研究所）「ソーシャルブックマークユーザのタグ付与行動に基づくスパマー判別手法」
-    url: https://www.ipsj.or.jp/award/webdb-award3.html
-
 talks:
   - date: 2026-11-24
     en: >

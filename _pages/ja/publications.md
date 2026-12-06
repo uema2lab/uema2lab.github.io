@@ -2,7 +2,7 @@
 layout: page
 title: 業績
 permalink: /ja/publications.html
-description: 論文・国際会議・研究報告・特許（新しい順）。<a href="https://scholar.google.com/citations?user=eIKdQUQAAAAJ" target="_blank" rel="noopener">Google Scholar</a> もご覧ください。
+description: 論文・国際会議・研究報告・特許（新しい順）
 nav: false
 lang: ja
 en_url: /publications/
@@ -21,6 +21,8 @@ en_url: /publications/
   {% endfor %}
   <a class="lang-en" href="{{ page.en_url | default: '/' | relative_url }}" lang="en"><i class="fa-solid fa-globe"></i> English</a>
 </nav>
+
+被引用数などは [Google Scholar](https://scholar.google.com/citations?user=eIKdQUQAAAAJ){:target="_blank" rel="noopener"} もご覧ください。
 
 ## 国際会議・国際論文誌
 

@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description: Journal articles, conference papers, technical reports, and patents (newest first). See also <a href="https://scholar.google.com/citations?user=eIKdQUQAAAAJ" target="_blank" rel="noopener">Google Scholar</a>.
+description: Journal articles, conference papers, technical reports, and patents (newest first).
 nav: true
 nav_order: 2
 ---
@@ -14,6 +14,8 @@ nav_order: 2
 <!-- Bibsearch Feature -->
 
 {% include bib_search.liquid %}
+
+See also [Google Scholar](https://scholar.google.com/citations?user=eIKdQUQAAAAJ){:target="_blank" rel="noopener"} for citation counts.
 
 ## International Conferences & Journals
 
