@@ -63,7 +63,7 @@ role_labels:
   M1: 修士1年
   B4: 学部4年
   B3: 学部3年
-pi_photo: /assets/img/uematsu.webp
+pi_photo: https://github.com/alfyukio.png?size=280 # GitHub profile image (alfyukio)
 _styles: >
   .member-group { margin-top: 2.5rem; }
   .member-group h2 { font-size: 1.4rem; border-bottom: 1px solid var(--global-divider-color); padding-bottom: .4rem; margin-bottom: 1.2rem; }
@@ -208,10 +208,12 @@ _styles: >
   <div class="member-grid">
     {% for m in group_members %}
     <div class="member-card">
-      {% assign display_name = m.name_ja | default: m.name %} {% if m.image %}
+      {% assign display_name = m.name_ja | default: m.name %} {% assign gh_user = m.github | split: '/' | last %} {% if m.image %}
       <img class="member-photo" src="{{ m.image | relative_url }}" alt="{{ display_name }}" loading="lazy" />
+      {% elsif gh_user %}
+      <img class="member-photo" src="https://github.com/{{ gh_user }}.png?size=240" alt="{{ display_name }}" loading="lazy" />
       {% else %}
-      <div class="member-initial" aria-hidden="true">{{ display_name | slice: 0 | upcase }}</div>
+      <div class="member-initial" data-identicon="{{ display_name }}" aria-hidden="true">{{ display_name | slice: 0 | upcase }}</div>
       {% endif %}
       <p class="member-name">{{ display_name }}</p>
       {% if m.name_ja %}
@@ -269,3 +271,5 @@ group_by: 'year' | sort: 'name' | reverse %} {% if alumni.size > 0 %}
 {% endif %} {% if site.data.members_meta.synced_at %}
 <p class="member-updated">最終更新：{{ site.data.members_meta.synced_at | date: '%Y-%m-%d' }}（Notion から自動同期）</p>
 {% endif %}
+
+<script src="{{ '/assets/js/lab-identicon.js' | relative_url }}" defer></script>

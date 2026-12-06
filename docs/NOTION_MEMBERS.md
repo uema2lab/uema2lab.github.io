@@ -18,7 +18,7 @@
 - **Role**（役職）: セレクト。`Faculty` / `Professor` / `Associate Professor` / `Visiting Associate Professor`（客員准教授） / `Assistant Professor` / `Researcher` / `Visiting Researcher`（客員研究員） / `D1`〜`D3` / `M1` `M2` / `B3` `B4` / `Visiting Researcher` / `Alumni` など（`修士2年` などの日本語の値でも可）
 - **Affiliation**（所属）: テキスト。研究室外のメンバーのみ（例: 創域情報学部）。カードに小さく表示
 - **Research Topic**（研究テーマ）: テキスト。カードに表示。卒業生は Thesis として表に表示
-- **Photo**（写真）: ファイル。自動で縮小して `assets/img/members/` に保存
+- **Photo**（写真）: ファイル。**通常は空欄でOK**。空欄なら GitHub のプロフィール画像（`https://github.com/<ユーザー名>.png`）を自動で表示し、GitHub も無い人には名前から作った GitHub 風のアイコンを表示します。GitHub と違う写真を使いたい人だけここに入れてください（自動で縮小して `assets/img/members/` に保存）
 - **Email**（メール）: メール。公開してよい場合のみ（空欄ならサイトに出ません）
 - **Website**（Webサイト） / **GitHub**: URL
 - **Year**（年度）: 数値。卒業生は卒業した年（西暦、例: 2026年3月卒 → 2026）。在学生は空欄で可

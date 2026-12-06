@@ -39,7 +39,7 @@ groups:
   - title: "Visitors & Collaborators"
     roles: [Research Student, Collaborator, 訪問研究者, 研究生, 共同研究員]
 alumni_roles: [Alumni, 卒業生]
-pi_photo: /assets/img/uematsu.webp
+pi_photo: https://github.com/alfyukio.png?size=280 # GitHub profile image (alfyukio)
 _styles: >
   .member-group { margin-top: 2.5rem; }
   .member-group h2 { font-size: 1.4rem; border-bottom: 1px solid var(--global-divider-color); padding-bottom: .4rem; margin-bottom: 1.2rem; }
@@ -158,10 +158,12 @@ _styles: >
   <div class="member-grid">
     {% for m in group_members %}
     <div class="member-card">
-      {% if m.image %}
+      {% assign gh_user = m.github | split: '/' | last %} {% if m.image %}
       <img class="member-photo" src="{{ m.image | relative_url }}" alt="{{ m.name }}" loading="lazy" />
+      {% elsif gh_user %}
+      <img class="member-photo" src="https://github.com/{{ gh_user }}.png?size=240" alt="{{ m.name }}" loading="lazy" />
       {% else %}
-      <div class="member-initial" aria-hidden="true">{{ m.name | slice: 0 | upcase }}</div>
+      <div class="member-initial" data-identicon="{{ m.name_ja | default: m.name }}" aria-hidden="true">{{ m.name | slice: 0 | upcase }}</div>
       {% endif %}
       <p class="member-name">{{ m.name }}</p>
       {% if m.name_ja %}
@@ -219,3 +221,5 @@ group_by: 'year' | sort: 'name' | reverse %} {% if alumni.size > 0 %}
 {% endif %} {% if site.data.members_meta.synced_at %}
 <p class="member-updated">Last updated: {{ site.data.members_meta.synced_at | date: '%Y-%m-%d' }} (synced from Notion)</p>
 {% endif %}
+
+<script src="{{ '/assets/js/lab-identicon.js' | relative_url }}" defer></script>
