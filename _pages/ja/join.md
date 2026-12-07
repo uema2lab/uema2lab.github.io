@@ -22,6 +22,19 @@ en_url: /join/
   <a class="lang-en" href="{{ page.en_url | default: '/' | relative_url }}" lang="en"><i class="fa-solid fa-globe"></i> English</a>
 </nav>
 
+<section class="lab-join-hero lab-bleed" style="background-image: url('{{ '/assets/img/campus/jphacks-talk.webp' | relative_url }}')" aria-label="配属希望の方へ">
+<div class="lab-join-body">
+<p class="lab-join-kicker">Join us &middot; 植松研究室</p>
+<h2 class="lab-join-title"><span>その先の検索を、</span><br /><span>一緒につくろう。</span></h2>
+<p class="lab-join-lead">アルゴリズムから、実際に使われるシステムまで。東京理科大学 植松研究室で、一緒に研究しませんか。</p>
+<div class="lab-join-actions">
+<a class="is-primary" href="{{ '/ja/contact.html' | relative_url }}"><i class="fa-solid fa-envelope"></i> 研究室見学のお問い合わせ</a>
+<a href="{{ '/ja/research.html' | relative_url }}">研究内容を見る <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+</div>
+<p class="lab-join-caption">Yukio Uematsu at JPHACKS</p>
+</section>
+
 ## こんな人を歓迎します
 
 **「検索はどうやって動いているのか」**に興味があり、実際に使われるシステムを作りたい人を歓迎します。研究経験は問いません。プログラミングが好きで、論文を読み、実際のデータでアイデアを試すことを楽しめることが大切です。研究室で身につく主なスキルは次のとおりです。

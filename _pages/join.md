@@ -9,6 +9,19 @@ nav_order: 6
 
 <p class="lang-ja" style="text-align: right; font-size: 0.85rem; margin: 0 0 0.5rem"><a href="{{ '/ja/join.html' | relative_url }}" lang="ja"><i class="fa-solid fa-globe"></i> 日本語</a></p>
 
+<section class="lab-join-hero lab-bleed" style="background-image: url('{{ '/assets/img/campus/jphacks-talk.webp' | relative_url }}')" aria-label="Join us">
+<div class="lab-join-body">
+<p class="lab-join-kicker">Join us &middot; Uematsu Laboratory</p>
+<h2 class="lab-join-title" lang="en"><span>Find what&rsquo;s next.</span><br /><span>Build it with us.</span></h2>
+<p class="lab-join-lead">From search algorithms to systems that people actually use &mdash; come and do research with us at Tokyo University of Science.</p>
+<div class="lab-join-actions">
+<a class="is-primary" href="{{ '/contact/' | relative_url }}"><i class="fa-solid fa-envelope"></i> Contact us</a>
+<a href="{{ '/research/' | relative_url }}">Our research <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+</div>
+<p class="lab-join-caption">Yukio Uematsu at JPHACKS</p>
+</section>
+
 ## What we look for
 
 We welcome students who are curious about **how search works** and want to build systems that people actually use.

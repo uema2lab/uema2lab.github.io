@@ -687,3 +687,139 @@ html[data-theme="dark"] .lab-hero-title span {
   height: 100%;
   display: block;
 }
+
+/* ----------------------------------------------------------------------------
+ * Join page banner (photo of the PI at JPHACKS)
+ * ------------------------------------------------------------------------- */
+.lab-join-hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  min-height: clamp(26rem, 72vh, 40rem);
+  margin-top: 0.5rem;
+  margin-bottom: 3.5rem;
+  background: #0b1f3a center 30% / cover no-repeat;
+  color: #fff;
+  overflow: hidden;
+}
+.lab-join-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(270deg, rgba(6, 18, 38, 0.9) 0%, rgba(6, 18, 38, 0.6) 34%, rgba(6, 18, 38, 0) 62%),
+    linear-gradient(0deg, rgba(6, 18, 38, 0.75) 0%, rgba(6, 18, 38, 0) 45%);
+}
+.lab-join-body {
+  position: relative;
+  z-index: 1;
+  width: min(30rem, 100%);
+  margin-right: max(1.5rem, calc((100vw - 900px) / 2));
+  padding: 2.5rem 0 3rem;
+  text-align: left;
+}
+.lab-join-body p,
+.lab-join-body h2 {
+  color: #fff;
+}
+.lab-join-kicker {
+  font-family: var(--lab-font-head);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  opacity: 0.85;
+  margin-bottom: 1.1rem;
+}
+.lab-join-title {
+  margin: 0 0 1.2rem;
+  font-family: var(--lab-font-body);
+  font-weight: 900;
+  font-size: clamp(1.7rem, 3.6vw, 2.6rem);
+  line-height: 1.3;
+}
+.lab-join-title[lang="en"] {
+  font-family: var(--lab-font-head);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.lab-join-title span {
+  display: inline-block;
+  background: #fff;
+  color: #0d1b2a;
+  padding: 0.04em 0.3em 0.08em;
+  margin: 0.06em 0;
+}
+.lab-join-lead {
+  font-size: 0.95rem;
+  line-height: 1.9;
+  opacity: 0.92;
+  margin-bottom: 1.5rem;
+}
+.lab-join-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+.lab-join-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.2rem;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 999px;
+  font-family: var(--lab-font-head);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff !important;
+  text-decoration: none !important;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+.lab-join-actions a.is-primary,
+.lab-join-actions a:hover {
+  background: #fff;
+  color: #0d1b2a !important;
+}
+.lab-join-caption {
+  position: absolute;
+  z-index: 1;
+  left: max(1rem, calc((100vw - 900px) / 2));
+  bottom: 1rem;
+  font-family: var(--lab-font-head);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.75);
+  margin: 0;
+}
+@media (max-width: 767px) {
+  /* stack: full photo on top (3:2), text on a dark panel below */
+  .lab-join-hero {
+    display: block;
+    min-height: 0;
+    padding-top: 58vw;
+    background-color: #0b1f3a;
+    background-position: center top;
+    background-size: 100% auto;
+  }
+  .lab-join-hero::before {
+    background: linear-gradient(180deg, rgba(11, 31, 58, 0) 0, rgba(11, 31, 58, 0) 42vw, #0b1f3a 66.7vw, #0b1f3a 100%);
+  }
+  .lab-join-body {
+    width: auto;
+    margin: 0 1.25rem;
+    padding: 0 0 2.6rem;
+  }
+  .lab-join-caption {
+    top: 0.9rem;
+    bottom: auto;
+    left: 1.25rem;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+  }
+}
