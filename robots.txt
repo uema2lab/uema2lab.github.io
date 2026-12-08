@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://uema2lab.github.io/sitemap.xml
+Sitemap: https://uema2lab.ist.tus.ac.jp/sitemap.xml
